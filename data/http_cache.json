@@ -1,0 +1,3730 @@
+{
+ "http://feeds.feedburner.com/alayam-daily-economic-news": {
+  "last_modified": "Tue, 24 Nov 2026 22:39:29 GMT"
+ },
+ "http://nworker.ru/rss": {
+  "etag": "\"0110a108502baea1792dafc4afc963df\"",
+  "last_modified": "Fri, 11 Dec 2026 10:44:01 GMT"
+ },
+ "http://sowetan.co.za/arc/outboundfeeds/rss/": {
+  "etag": "W/\"12fb2-uwyjyLSryEaJRGkF1rAKb1DVGHc\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:33 GMT"
+ },
+ "http://timesofindia.indiatimes.com/rssfeedstopstories.cms": {
+  "etag": "\"042343aa1c45741de3636cdaf22973e85-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:41:56 GMT"
+ },
+ "http://www.albanyherald.com/feed": {
+  "etag": "W/\"7d62171a4dfeb92ef460d6e3a8e32c61\"",
+  "last_modified": "Sat, 12 Dec 2026 05:00:00 GMT"
+ },
+ "http://www.bild.de/rss-feeds/rss-16725492,feed=home.bild.html": {
+  "etag": "W/\"063d075ea032575e814886b5b7f0c5761\""
+ },
+ "http://www.diariodeburgos.es/RSS/DBPortada.xml": {
+  "etag": "\"80b28ff33a8add1:0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:09 GMT"
+ },
+ "http://www.eltribuno.com/salta/rss-new/portada.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:11:07 GMT"
+ },
+ "http://www.fortwayne.com/rss": {
+  "etag": "\"c126946e4099064bed2ca52874a221b8-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 23:02:01 GMT"
+ },
+ "http://www.goettinger-tageblatt.de/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"20df1-KZjeo84okAN5HRl8HtigNs+XWdk\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:58 GMT"
+ },
+ "http://www.illawarramercury.com.au/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 02:00:00 GMT"
+ },
+ "http://www.island.lk/feed": {
+  "etag": "\"9689828d2ea24b1354eb060c1708a86b-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 06:46:41 GMT"
+ },
+ "http://www.lehighvalleylive.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"17b84-Qo5RUIzd7B8cvIwO8XWBFViCahI\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:01 GMT"
+ },
+ "http://www.minnpost.com/feed/": {
+  "etag": "W/\"a8b7bf70518cb5c58eef90f9fd30b35e\"",
+  "last_modified": "Fri, 11 Dec 2026 22:26:29 GMT"
+ },
+ "http://www.stcatharinesstandard.ca/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory": {
+  "etag": "W/f388f8bda6de57184160bd0f4dc830c5",
+  "last_modified": "Sat, 12 Dec 2026 13:14:23 GMT"
+ },
+ "http://www.stltoday.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory": {
+  "etag": "W/2cf6fbf6c46bf5b97c41eb3f04e3ac28",
+  "last_modified": "Sat, 12 Dec 2026 13:16:00 GMT"
+ },
+ "http://www.syracuse.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"1f449-eBFOGA882fxuN5q6j8eal4SYI9M\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:40 GMT"
+ },
+ "http://www.tagblatt.ch/ostschweiz.rss": {
+  "etag": "W/\"ac0b-+1Fau/G8Clk5+INmR7A/2jFqXu4\""
+ },
+ "http://www.verdade.co.mz/rss": {
+  "last_modified": "Fri, 11 Dec 2026 16:01:42 GMT"
+ },
+ "https://2001online.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 12:14:42 GMT"
+ },
+ "https://24.hu/feed/": {
+  "etag": "\"7610093dabc0cab9c36cc1709b177f67\"",
+  "last_modified": "Sat, 12 Dec 2026 13:41:01 GMT"
+ },
+ "https://24.kg/rss/": {
+  "etag": "W/\"02b14f5ad2a5b393b28e\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:00 GMT"
+ },
+ "https://24ora.com/feed/": {
+  "etag": "W/\"e53e9ea27a5f5e29e73576849ed540c3\"",
+  "last_modified": "Sat, 12 Dec 2026 12:00:00 GMT"
+ },
+ "https://444.hu/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:48:02 GMT"
+ },
+ "https://6yka.com/feed/": {
+  "etag": "W/\"41ef5ac83751933b236cfc4d29d9366c\"",
+  "last_modified": "Sat, 12 Dec 2026 14:00:00 GMT"
+ },
+ "https://aawsat.com/feed": {
+  "etag": "W/\"1797083185\"",
+  "last_modified": "Sat, 12 Dec 2026 13:46:25 GMT"
+ },
+ "https://abbynews.com/rss": {
+  "etag": "W/\"4933e6a0a3412d48e116a3e874d584a4\"",
+  "last_modified": "Sat, 12 Dec 2026 03:00:11 GMT"
+ },
+ "https://actualite.cd/feed": {
+  "etag": "W/\"1797080580\"",
+  "last_modified": "Sat, 12 Dec 2026 13:03:00 GMT"
+ },
+ "https://actucameroun.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 12:56:24 GMT"
+ },
+ "https://admin.klops.ru/rss/rss": {
+  "etag": "W/\"b3d81a9bedc598218aec8d24e6f585fb\""
+ },
+ "https://aframnews.com/feed/": {
+  "etag": "W/\"6af48852d5f0088938378b3cce684490\"",
+  "last_modified": "Sat, 12 Dec 2026 08:50:27 GMT"
+ },
+ "https://ahoraeg.com/feed/": {
+  "etag": "\"fa0beb13849178b0c5e29f3b207669ec\""
+ },
+ "https://ajel.sa/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:12 GMT"
+ },
+ "https://alamogordonews.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 12:00:00 GMT"
+ },
+ "https://albernivalleynews.com/rss": {
+  "etag": "W/\"c42fe7d86dfea8ba0227e8b38a9cf7fe\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:13 GMT"
+ },
+ "https://almadapaper.net/rss": {
+  "last_modified": "Sat, 12 Dec 2026 08:58:14 GMT"
+ },
+ "https://alwatan.sy/feed/": {
+  "etag": "\"f2301469a06a386dd01094115938ed31\"",
+  "last_modified": "Sat, 12 Dec 2026 12:49:36 GMT"
+ },
+ "https://amandala.com.bz/news/feed/": {
+  "etag": "W/\"af66d1b955a459044288a8742860b3b4\""
+ },
+ "https://anasozu.com/feed/": {
+  "etag": "W/\"6b9c333171fd7f1f5e983cb445c20b5e\"",
+  "last_modified": "Sat, 12 Dec 2026 05:14:53 GMT"
+ },
+ "https://andamanchronicle.net/feed/": {
+  "etag": "\"05acf30342c2d7caade8db9a7fe520d5\"",
+  "last_modified": "Fri, 11 Dec 2026 19:39:41 GMT"
+ },
+ "https://andamansheekha.com/feed/": {
+  "last_modified": "Fri, 11 Dec 2026 18:14:30 GMT"
+ },
+ "https://antiguaobserver.com/feed/": {
+  "etag": "W/\"0d8e2ed31114c0a83add5036ddfe15dd\"",
+  "last_modified": "Fri, 11 Dec 2026 03:00:21 GMT"
+ },
+ "https://antilla-martinique.com/feed/": {
+  "etag": "\"67c23d368a9a73fb72b7c3f21447154c-gzip\""
+ },
+ "https://api.axios.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:43:03 GMT"
+ },
+ "https://aprovinciadopara.com.br/feed/": {
+  "etag": "\"d67ae8599497147013118ba3c0772061\"",
+  "last_modified": "Sat, 12 Dec 2026 12:36:29 GMT"
+ },
+ "https://arktimes.com/feed": {
+  "etag": "W/\"d3d292efa2f0ad5e1ac3cbdbe782e81d\"",
+  "last_modified": "Sat, 12 Dec 2026 11:15:00 GMT"
+ },
+ "https://asiaplus.news/feed/": {
+  "etag": "W/\"22c7ad51713c131af5f1c15ef5740f28\"",
+  "last_modified": "Sat, 12 Dec 2026 11:01:00 GMT"
+ },
+ "https://assabah.ma/feed": {
+  "etag": "W/\"052e3d06263d20b32a2ca2e40d2284ef\"",
+  "last_modified": "Thu, 12 Nov 2026 06:51:32 GMT"
+ },
+ "https://assets.censor.net/rss/censor.net/rss_uk_feed.xml": {
+  "etag": "W/\"f46b207170d708de7061946e6925b8c2\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:01 GMT"
+ },
+ "https://atarde.com.br/rss": {
+  "etag": "W/\"clean-rss.20261212-101354-identity\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:52 GMT"
+ },
+ "https://auroradolima.com/feed/": {
+  "etag": "W/\"4c1bc9c05918996e516c7c747a111184\"",
+  "last_modified": "Fri, 11 Dec 2026 09:32:51 GMT"
+ },
+ "https://avadhnama.com/feed/": {
+  "etag": "\"676d7e04466a8f2a73499473a157de63\"",
+  "last_modified": "Sat, 12 Dec 2026 10:11:35 GMT"
+ },
+ "https://barbadostoday.bb/feed/": {
+  "etag": "\"eb4dc520dd8f53ac75530f475264df17\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:50 GMT"
+ },
+ "https://bb.is/feed/": {
+  "etag": "W/\"a58778c34f68d620d90eb7f5f2e910c3\"",
+  "last_modified": "Sat, 12 Dec 2026 11:27:00 GMT"
+ },
+ "https://bdnews24.com/news_sitemap.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:14:04 GMT"
+ },
+ "https://be7.co.il/feed/": {
+  "last_modified": "Thu, 10 Dec 2026 20:52:59 GMT"
+ },
+ "https://bernews.com/feed/": {
+  "etag": "\"b044f000e7bd6c8feec9a240e6c1ebd3-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:21 GMT"
+ },
+ "https://betpower.cd/rss": {
+  "last_modified": "Thu, 05 Mar 2026 09:16:22 GMT"
+ },
+ "https://bialystok.wyborcza.pl/pub/rss/bialystok.xml": {
+  "last_modified": "Sat, 12 Dec 2026 05:00:53 GMT"
+ },
+ "https://blueprint.ng/feed/": {
+  "etag": "W/\"92282eb1491e87a2a4d7ebc205198038\"",
+  "last_modified": "Sat, 12 Dec 2026 12:59:37 GMT"
+ },
+ "https://borba.me/feed/": {
+  "etag": "W/\"278d9532964e7bb29e4443b598203fc2\"",
+  "last_modified": "Sun, 01 Nov 2026 19:03:46 GMT"
+ },
+ "https://brnensky.denik.cz/rss/vse.xml": {
+  "etag": "W/\"4aa61602c75e2ac9e557e6f986a0f1a8\""
+ },
+ "https://buffalonews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc": {
+  "etag": "W/fca7560f096ed5c6bf385f7f2fe5120a",
+  "last_modified": "Sat, 12 Dec 2026 13:15:52 GMT"
+ },
+ "https://burkina24.com/feed/": {
+  "etag": "\"642ee6479ca03d93993dc8beddb3bc6b-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 10:11:58 GMT"
+ },
+ "https://burnslakelakesdistrictnews.com/rss": {
+  "etag": "W/\"75524ab933b105de898c3c30479d3b4b\"",
+  "last_modified": "Sat, 12 Dec 2026 02:14:14 GMT"
+ },
+ "https://bvinews.com/rss": {
+  "etag": "W/\"9f63e8821bafa89c9704b305b971d86b\"",
+  "last_modified": "Fri, 11 Dec 2026 11:38:17 GMT"
+ },
+ "https://bworldonline.com/feed/": {
+  "etag": "W/\"44701fd29665cae0187b1ab00e083ef7-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 18:37:05 GMT"
+ },
+ "https://bydgoszcz.wyborcza.pl/pub/rss/bydgoszcz.xml": {
+  "last_modified": "Sat, 12 Dec 2026 12:08:53 GMT"
+ },
+ "https://calgaryherald.com/feed/atom": {
+  "etag": "\"2b0dcdb11b2b7a99e7e8d14ae92a0968\"",
+  "last_modified": "Sat, 28 Nov 2026 03:37:24 GMT"
+ },
+ "https://calgarysun.com/feed/atom": {
+  "etag": "\"0804776dc3a6a1873bfec54ebf18b410\"",
+  "last_modified": "Sat, 12 Dec 2026 11:00:26 GMT"
+ },
+ "https://cambojanews.com/feed/": {
+  "etag": "W/\"e77ede57b2708d11ca5fbd0fe15ec101\"",
+  "last_modified": "Fri, 11 Dec 2026 12:32:11 GMT"
+ },
+ "https://capitalethiopia.com/feed/": {
+  "etag": "\"4968c0e06bc4757a878955227ed8f01d-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 13:53:34 GMT"
+ },
+ "https://cartamz.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 08:37:55 GMT"
+ },
+ "https://cdn.idomin.com/rss/gn_rss_allArticle.xml": {
+  "etag": "\"41fed-660b10e89e5df-gzip\"",
+  "last_modified": "Fri, 20 Nov 2026 08:30:29 GMT"
+ },
+ "https://ceskobudejovicky.denik.cz/rss/vse.xml": {
+  "etag": "W/\"3f60f42c5026bbaa5a922fc13c552fb6\""
+ },
+ "https://chandrikadaily.com/feed": {
+  "etag": "\"efe35eeb8f3fed1821f348c1d52e900f\"",
+  "last_modified": "Sat, 12 Dec 2026 12:40:54 GMT"
+ },
+ "https://civil.ge/feed": {
+  "etag": "\"bac54c9c2b55c0a354a229704806fb3f\"",
+  "last_modified": "Fri, 11 Dec 2026 15:24:52 GMT"
+ },
+ "https://claremontcourier.com/feed/": {
+  "etag": "W/\"c180a3695d7644199421e457dd475f93\"",
+  "last_modified": "Fri, 11 Dec 2026 22:20:45 GMT"
+ },
+ "https://clmais.com.br/rss": {
+  "etag": "\"10dc0ab522ccb4493cdacc9f2bfe5217\"",
+  "last_modified": "Sat, 12 Dec 2026 05:06:40 GMT"
+ },
+ "https://cms.patrika.com/googlefeed/blog/category/national-news": {
+  "etag": "W/\"f356d88371c2351f401c30ad4d31366e\"",
+  "last_modified": "Sat, 12 Dec 2026 12:22:17 GMT"
+ },
+ "https://confidencial.digital/rss": {
+  "last_modified": "Sat, 12 Dec 2026 07:35:00 GMT"
+ },
+ "https://corbeaunews-centrafrique.org/feed/": {
+  "etag": "\"872a8780f6be9a7b05c0197a5453a44b\"",
+  "last_modified": "Fri, 11 Dec 2026 12:00:00 GMT"
+ },
+ "https://correodelcaroni.com/feed/": {
+  "etag": "W/\"d9e81c5c7a69b07a3afc8c7746577114\"",
+  "last_modified": "Sat, 12 Dec 2026 07:06:22 GMT"
+ },
+ "https://cyprus-mail.com/feed": {
+  "etag": "W/\"79e4e672f4a60221fea0a8ff846e7e23\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:33 GMT"
+ },
+ "https://dagbladdewest.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 11:30:31 GMT"
+ },
+ "https://dailyguidenetwork.com/feed/": {
+  "last_modified": "Fri, 11 Dec 2026 20:50:12 GMT"
+ },
+ "https://dailynews.co.tz/feed/": {
+  "etag": "\"4ad57c8e3aaed19e22051ce127075f45\"",
+  "last_modified": "Sat, 12 Dec 2026 11:46:34 GMT"
+ },
+ "https://dailynews.co.zw/feed/": {
+  "etag": "\"6e0d6a8dfdc38b4158bbedee175cf88c-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 10:01:45 GMT"
+ },
+ "https://dailypost.in/?feed=rss2": {
+  "etag": "\"b4f981f897f1b415b044ac109e8fa71d-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:02:17 GMT"
+ },
+ "https://dailypost.ng/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:03:09 GMT"
+ },
+ "https://dailytimes.com.pk/feed/": {
+  "etag": "W/\"348b0056111ef23a339bb39a9c17bd82\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:48 GMT"
+ },
+ "https://dailytrust.com/rss": {
+  "etag": "W/\"aa763af8c2e60ce2ef8976747438a099\"",
+  "last_modified": "Sat, 12 Dec 2026 11:11:18 GMT"
+ },
+ "https://dantri.com.vn/rss/home.rss": {
+  "etag": "\"564dfeaa398add1:0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:06:57 GMT"
+ },
+ "https://daymohk-gazet.ru/feed": {
+  "etag": "\"e6cb8ba04694330a1e4b33fd2d79d0af\"",
+  "last_modified": "Thu, 12 Nov 2026 07:54:51 GMT"
+ },
+ "https://defimedia.info/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:15:50 GMT"
+ },
+ "https://denikn.cz/feed/": {
+  "etag": "W/\"87a2b3772d9535d335d5859734cbbdca-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:53 GMT"
+ },
+ "https://dennikn.sk/feed/": {
+  "etag": "W/\"7ebd04dba46af98237c699993672ce8a-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:06 GMT"
+ },
+ "https://deshdoot.com/feed/": {
+  "etag": "W/\"d9e375b76e8f6f00c5c026052d867b1e\"",
+  "last_modified": "Sat, 12 Dec 2026 12:40:05 GMT"
+ },
+ "https://dharitri.com/rss": {
+  "etag": "\"8767e76aeb8035a0ae114938846fbadc\"",
+  "last_modified": "Sat, 12 Dec 2026 13:07:10 GMT"
+ },
+ "https://diario.mx/rss/feed.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:01:20 GMT"
+ },
+ "https://diarioavance.com/feed/": {
+  "etag": "\"d86e46932002376ee9af682bf5bb481c-gzip\"",
+  "last_modified": "Wed, 09 Dec 2026 17:35:47 GMT"
+ },
+ "https://diariocorreo.pe/arcio/rss/": {
+  "etag": "W/\"71689-x0HX22AGlyapiNGII6Quw2stAFE\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:59 GMT"
+ },
+ "https://diariodopara.com.br/feed/": {
+  "etag": "W/\"82f22c0d0762694360256805022b7a63\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:00 GMT"
+ },
+ "https://diariodosacores.pt/feed/": {
+  "etag": "W/\"cb64351ad528f594d62b948e8ec05498\"",
+  "last_modified": "Sat, 12 Dec 2026 13:05:42 GMT"
+ },
+ "https://diariolavozdelsureste.com/feed/": {
+  "last_modified": "Mon, 07 Dec 2026 07:53:05 GMT"
+ },
+ "https://diariorombe.es/feed/": {
+  "etag": "\"72fdcc9b4a02303486fbbb53d3370500\"",
+  "last_modified": "Fri, 11 Dec 2026 18:03:05 GMT"
+ },
+ "https://diggers.news/feed/": {
+  "etag": "\"b1ca0579fc0bdbc5dc41deafc332c7a0\"",
+  "last_modified": "Sat, 12 Dec 2026 08:54:41 GMT"
+ },
+ "https://dwtonline.com/feed/": {
+  "etag": "\"f3b39b74ac1c073b0b95854f61c53be5-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:02:00 GMT"
+ },
+ "https://e-thessalia.gr/feed/": {
+  "etag": "\"476ad-65f60c26e6845-gzip\"",
+  "last_modified": "Tue, 03 Nov 2026 15:17:23 GMT"
+ },
+ "https://eastoregonian.com/rss": {
+  "etag": "W/\"d29a054f8683edb41232e43339c24260\"",
+  "last_modified": "Sat, 12 Dec 2026 04:30:11 GMT"
+ },
+ "https://economictimes.indiatimes.com/rssfeedsdefault.cms": {
+  "etag": "\"069e90ac7a3c8cec633d5928d7af388fd-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:31:12 GMT"
+ },
+ "https://edmontonjournal.com/feed/atom": {
+  "etag": "\"7f0c2456ce103605e99d6b714aa6912d\"",
+  "last_modified": "Sat, 28 Nov 2026 05:25:04 GMT"
+ },
+ "https://efectococuyo.com/rss": {
+  "etag": "W/\"a19b1c29b37c02d72ba91c3aaebbe039\"",
+  "last_modified": "Fri, 11 Dec 2026 20:03:59 GMT"
+ },
+ "https://eisamay.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:09:21 GMT"
+ },
+ "https://ekstrabladet.dk/rssfeed/nyheder/": {
+  "etag": "W/\"23e9-Typd+72PmFZ8eiMAcXh5bV2NI24\""
+ },
+ "https://el1.com.ar/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:00:20 GMT"
+ },
+ "https://eladelantado.com/feed/": {
+  "etag": "\"9f665a299a7fe1e0a0078661a778acb3-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 06:05:21 GMT"
+ },
+ "https://elciudadanoweb.com/feed/": {
+  "etag": "\"8dbb-6626f16f553e4\"",
+  "last_modified": "Sat, 12 Dec 2026 12:38:46 GMT"
+ },
+ "https://eldebate.com.ar/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:00:00 GMT"
+ },
+ "https://eldeber.com.bo/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:14:48 GMT"
+ },
+ "https://eldesconcierto.cl/rss/pages/ultimas-noticias.xml": {
+  "etag": "\"61bc2b053d561c6490af12a1c2663c60\"",
+  "last_modified": "Sat, 12 Dec 2026 12:18:10 GMT"
+ },
+ "https://eldia.com.do/feed/": {
+  "etag": "W/\"1f517473fece751d9db4490e7dd33ebc\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:22 GMT"
+ },
+ "https://eldiariony.com/rss": {
+  "etag": "W/\"ae010f31333a650b2792238bb457baff\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:12 GMT"
+ },
+ "https://elheraldodesaltillo.mx/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 03:25:39 GMT"
+ },
+ "https://elinformadorve.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 05:57:54 GMT"
+ },
+ "https://elpitazo.net/feed/": {
+  "etag": "W/\"41aaf29fb7680e648e97d3f3c1f9e608\"",
+  "last_modified": "Sat, 12 Dec 2026 01:12:09 GMT"
+ },
+ "https://elsigloweb.com/feed/": {
+  "etag": "\"a3a4a13a8bbd966127ab89d2e4f46d33-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 13:50:41 GMT"
+ },
+ "https://elthraki.gr/feed/": {
+  "etag": "\"2348afb5bfa4a1837e5cf64245920c33\"",
+  "last_modified": "Sat, 12 Dec 2026 11:00:00 GMT"
+ },
+ "https://eltiempo.pe/feed/": {
+  "etag": "\"6765140b7599928c50460651df369a82\"",
+  "last_modified": "Sat, 12 Dec 2026 05:20:53 GMT"
+ },
+ "https://eltiempove.com/rss": {
+  "etag": "\"13fc6214f4be70d165857b9eec0f2a13\"",
+  "last_modified": "Sat, 12 Dec 2026 09:19:08 GMT"
+ },
+ "https://eltribunodejujuy.com/feed": {
+  "etag": "W/\"4b37-rBX1Q0UV2t42hPntqNVewU6jAiQ\""
+ },
+ "https://esp.md/rss.xml": {
+  "etag": "\"1797082622-1\"",
+  "last_modified": "Sat, 12 Dec 2026 13:37:02 GMT"
+ },
+ "https://expansao.co.ao/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:35 GMT"
+ },
+ "https://extra.cw/feed/": {
+  "last_modified": "Sat, 31 Oct 2026 11:21:14 GMT"
+ },
+ "https://extra.globo.com/rss/extra": {
+  "etag": "\"d687690c6f37a506470072075dd84de8035fba2c\""
+ },
+ "https://fd.nl/sitemap/sitemap_google_news.xml": {
+  "etag": "W/\"49888d30151026ab2f3479d1294dd705\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:01 GMT"
+ },
+ "https://feed.delfi.lt/v2/channel/global-lt?format=rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:48:03 GMT"
+ },
+ "https://feeds.acast.com/public/shows/6437b7ae6a454e0011a47678": {
+  "etag": "W/\"djEuMi4wOjE3OTcwNTE2Mzk1Njk=\""
+ },
+ "https://feeds.ajc.com/arc/outboundfeeds/news-sitemap/?outputType=xml": {
+  "etag": "W/\"e463-V2rI+S+fhGo3+EacAkU1zQhMhnU\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:16 GMT"
+ },
+ "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada": {
+  "etag": "W/\"234f3-+ptAa+xg06sSVF/SAJw54QjrnLk\""
+ },
+ "https://feeds.expressen.se/nyheter/": {
+  "etag": "W/\"39fe-j/wR8BITe2Rozl08leanUJQyWaQ\""
+ },
+ "https://feeds.feedburner.com/3szekHirek": {
+  "last_modified": "Sat, 12 Dec 2026 12:01:37 GMT"
+ },
+ "https://feeds.feedburner.com/DominicaNewsOnline/": {
+  "last_modified": "Sat, 12 Dec 2026 04:34:08 GMT"
+ },
+ "https://feeds.feedburner.com/LaGacetaUltimoMomento?format=xml": {
+  "last_modified": "Sat, 12 Dec 2026 12:48:12 GMT"
+ },
+ "https://feeds.feedburner.com/PublicoRSS": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:30 GMT"
+ },
+ "https://feeds.feedburner.com/akita_news": {
+  "last_modified": "Sat, 12 Dec 2026 11:33:47 GMT"
+ },
+ "https://feeds.feedburner.com/expresso-geral": {
+  "last_modified": "Sat, 12 Dec 2026 11:40:55 GMT"
+ },
+ "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml": {
+  "etag": "W/\"fb8216-1e4e7-6626feaa77980\"",
+  "last_modified": "Sat, 12 Dec 2026 13:37:58 GMT"
+ },
+ "https://feeds.leparisien.fr/leparisien/rss": {
+  "etag": "W/\"86c5-zp9DH6r3FfkH170MnPh2Xbfh/r8\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:08 GMT"
+ },
+ "https://fokus.mk/feed/": {
+  "etag": "W/\"eb09592e7fbbe48c93cc9a5daa08d5f8\"",
+  "last_modified": "Sat, 12 Dec 2026 13:44:19 GMT"
+ },
+ "https://folhadegoias.info/feed": {
+  "etag": "W/\"77f187c479051b4e3917850b146f36ca\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:38 GMT"
+ },
+ "https://furat.alwehda.gov.sy/?feed=rss2": {
+  "etag": "\"74bab53021cdaa28b3c773b80833f8f8-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 10:41:55 GMT"
+ },
+ "https://ga.de/bonn/stadt-bonn/feed.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:54:42 GMT"
+ },
+ "https://gagauzinfo.md/rss": {
+  "last_modified": "Sat, 12 Dec 2026 11:41:49 GMT"
+ },
+ "https://gazetadascaldas.pt/feed/": {
+  "etag": "\"f3ca65ae26be667906c6cc069eabca3c\"",
+  "last_modified": "Fri, 11 Dec 2026 14:25:03 GMT"
+ },
+ "https://gazetaingush.ru/rss.xml": {
+  "etag": "\"1797081298\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:58 GMT"
+ },
+ "https://gazetamercantil.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 12:53:37 GMT"
+ },
+ "https://gazetashqiptare.al/feed/": {
+  "etag": "W/\"89b49533aeb33c5c2ec5467fa02bf93f\"",
+  "last_modified": "Sat, 12 Dec 2026 13:22:37 GMT"
+ },
+ "https://gazetasi.al/rss": {
+  "etag": "\"1230fe1b68e05ac69f6759bcd5db9edc\"",
+  "last_modified": "Sat, 12 Dec 2026 12:33:58 GMT"
+ },
+ "https://gazetavyborg.ru/news/rss/": {
+  "last_modified": "Thu, 28 Feb 2019 21:03:57 GMT"
+ },
+ "https://gazettenet.com/feed/": {
+  "etag": "W/\"1b94a551fbabc9250770c86a5e692040\"",
+  "last_modified": "Sat, 12 Dec 2026 13:01:39 GMT"
+ },
+ "https://gazzettadelsud.it/upload/assets/rss/producer-messina-homepage.xml": {
+  "etag": "W/\"6b1d4912-6dd16\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:02 GMT"
+ },
+ "https://gds.it/upload/assets/rss/producer-sicilia-homepage.xml": {
+  "etag": "W/\"6b1d4517-688f6\"",
+  "last_modified": "Sat, 12 Dec 2026 12:59:03 GMT"
+ },
+ "https://gestion.pe/arcio/rss/": {
+  "etag": "W/\"d1bb7-u+aPYKh2Jtk6o6IRKBwfkpE9e80\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:38 GMT"
+ },
+ "https://ghanaiantimes.com.gh/feed/": {
+  "etag": "\"a044d929b724a6a10c04b6dde029e0dd\"",
+  "last_modified": "Fri, 11 Dec 2026 17:30:05 GMT"
+ },
+ "https://goobjoog.com/feed/": {
+  "etag": "W/\"a35711a10312aa5df8cefc9ecf54d6bd\""
+ },
+ "https://gorzow.wyborcza.pl/pub/rss/gorzow.xml": {
+  "last_modified": "Sat, 12 Dec 2026 06:34:53 GMT"
+ },
+ "https://guineematin.com/feed/": {
+  "etag": "W/\"f2e92112c378cdacbf46110e103aa1c0-br\"",
+  "last_modified": "Sat, 12 Dec 2026 13:04:24 GMT"
+ },
+ "https://guineenews.org/feed/": {
+  "etag": "W/\"a46dd364141f6daabf960ba153aed21e\"",
+  "last_modified": "Sat, 12 Dec 2026 08:14:21 GMT"
+ },
+ "https://gujaratmitra.in/feed/": {
+  "etag": "W/\"a2456b49a605ce9937917b359f887db6\"",
+  "last_modified": "Sat, 21 Nov 2026 12:14:14 GMT"
+ },
+ "https://gulfnews.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:45:31 GMT"
+ },
+ "https://guyanatimesgy.com/feed/": {
+  "etag": "\"6bdbc7fa4eb86adbccfc08f2d133d0d9\""
+ },
+ "https://habarileo.co.tz/feed/": {
+  "etag": "\"bbb2cf5adaf8a8d2b954967f41f0dfe1\"",
+  "last_modified": "Sat, 12 Dec 2026 13:11:55 GMT"
+ },
+ "https://heimildin.is/rss/": {
+  "last_modified": "Sat, 12 Dec 2026 12:00:00 GMT"
+ },
+ "https://heraldpioneer.com/rss": {
+  "etag": "W/\"61c3ce845be7f58816a72b50f9891c14\"",
+  "last_modified": "Fri, 11 Dec 2026 22:38:41 GMT"
+ },
+ "https://hn.cz/?m=rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:14 GMT"
+ },
+ "https://hnrb.hunantoday.cn/rss.xml": {
+  "etag": "W/\"6b19102c-1861\"",
+  "last_modified": "Wed, 09 Dec 2026 08:24:12 GMT"
+ },
+ "https://hongkongfp.com/feed/": {
+  "etag": "W/\"6b4723a61f79c7032e1859110777e64e\"",
+  "last_modified": "Sat, 12 Dec 2026 07:37:32 GMT"
+ },
+ "https://hosadigantha.com/feed/": {
+  "etag": "\"5e47b530f872fe0e2b6934aa9a10d934\""
+ },
+ "https://hotnews.ro/feed": {
+  "etag": "W/\"22b242268fd8ad36dd4b0fec258b6c0b\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:29 GMT"
+ },
+ "https://hradecky.denik.cz/rss/vse.xml": {
+  "etag": "W/\"5cbf925be730feb6012ea66267e226b1\""
+ },
+ "https://hvg.hu/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:07 GMT"
+ },
+ "https://ibarakinews.jp/news/hphead.rss": {
+  "etag": "\"19ed-65e7e0d391940\"",
+  "last_modified": "Fri, 23 Oct 2026 08:49:01 GMT"
+ },
+ "https://ikon.mn/rss": {
+  "etag": "W/\"e21f3fd81a07affc4910f23ff37ea407\""
+ },
+ "https://ilmanifesto.it/rss": {
+  "etag": "\"6243cf4063b0f69c9209a0db39a71562-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:32:02 GMT"
+ },
+ "https://indeksonline.net/feed/": {
+  "etag": "W/\"a3288894ce608a1817e4739ace997382\"",
+  "last_modified": "Sat, 12 Dec 2026 13:57:49 GMT"
+ },
+ "https://indianexpress.com/feed": {
+  "etag": "W/\"2e0489ae72397f65162b3e37e4ba2b3e\"",
+  "last_modified": "Sat, 12 Dec 2026 11:37:18 GMT"
+ },
+ "https://inews.co.uk/rss": {
+  "etag": "W/\"2399aa0985a34ed779f9b81dea97e023\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:23 GMT"
+ },
+ "https://iol.co.za/rss/": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:09 GMT"
+ },
+ "https://irstar.kz/feed/": {
+  "etag": "\"943d0e25770b3715e6a3127bc9ac75a2\"",
+  "last_modified": "Fri, 11 Dec 2026 14:35:51 GMT"
+ },
+ "https://islandsbusiness.com/feed/": {
+  "etag": "W/\"4e5551084879acf52029254bb017aeb6\"",
+  "last_modified": "Fri, 11 Dec 2026 08:10:06 GMT"
+ },
+ "https://islandtimes.org/feed/": {
+  "etag": "W/\"8ebb6f34efe7ad128113f14274b17a87\"",
+  "last_modified": "Fri, 11 Dec 2026 09:53:54 GMT"
+ },
+ "https://istories.media/rss/all.xml": {
+  "etag": "W/\"6b1d2f00-343d0\"",
+  "last_modified": "Sat, 12 Dec 2026 11:24:48 GMT"
+ },
+ "https://jagbani.punjabkesari.in/newssitemap.xml": {
+  "etag": "W/\"abc32928f789dd1:0\"",
+  "last_modified": "Sat, 12 Dec 2026 05:10:51 GMT"
+ },
+ "https://jamahir.alwehda.gov.sy/?feed=rss2": {
+  "etag": "\"a251f407a0fc6f79bec93c9464fa4418-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 06:34:20 GMT"
+ },
+ "https://jamaica-gleaner.com/feed/news.xml": {
+  "etag": "\"1797078357\"",
+  "last_modified": "Sat, 12 Dec 2026 12:25:57 GMT"
+ },
+ "https://janamsakshi.org/rss": {
+  "etag": "W/\"42284863c5ae96d93bff9fa9e1b0b805\"",
+  "last_modified": "Sat, 12 Dec 2026 12:45:16 GMT"
+ },
+ "https://janayugomonline.com/feed/": {
+  "etag": "W/\"eaabd4467fe277de97a61e322a09d923\"",
+  "last_modified": "Sat, 12 Dec 2026 13:12:16 GMT"
+ },
+ "https://jang.com.pk/rss/1/1": {
+  "last_modified": "Sat, 12 Dec 2026 13:47:54 GMT"
+ },
+ "https://janmabhumi.in/rss": {
+  "etag": "\"ff276744a6da8a0db9d172d0756b4406\""
+ },
+ "https://jc.uol.com.br/ultimas/rss.xml": {
+  "etag": "W/\"6b1247d1-35fcb\"",
+  "last_modified": "Fri, 04 Dec 2026 04:55:45 GMT"
+ },
+ "https://jerseyeveningpost.com/feed/": {
+  "etag": "W/\"da1b83fdeeda89b8b63531ac3c84ff56\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:00 GMT"
+ },
+ "https://jeunessedalgerie.dz/feed/": {
+  "etag": "W/\"105a41d239492ae3207153d5b4ed0b2f\"",
+  "last_modified": "Fri, 11 Dec 2026 17:29:56 GMT"
+ },
+ "https://jewishjournal.com/feed/": {
+  "etag": "\"97fb80cc2e94ffc14a103ee66cd3621f\"",
+  "last_modified": "Sat, 12 Dec 2026 07:05:55 GMT"
+ },
+ "https://jhm.fr/rss": {
+  "last_modified": "Sat, 12 Dec 2026 11:00:00 GMT"
+ },
+ "https://juarezhoy.com.mx/feed/": {
+  "etag": "\"2348afb5bfa4a1837e5cf64245920c33\"",
+  "last_modified": "Sat, 12 Dec 2026 11:00:00 GMT"
+ },
+ "https://jubi.id/feed/": {
+  "etag": "\"fb6ed7b068d1fb645ef9c3f5b8c67098\"",
+  "last_modified": "Tue, 01 Dec 2026 04:39:22 GMT"
+ },
+ "https://kaieteurnewsonline.com/feed/": {
+  "etag": "W/\"505c9f74299991c4ef5d01c816db897d\"",
+  "last_modified": "Sat, 12 Dec 2026 10:24:41 GMT"
+ },
+ "https://karpatinfo.net/rss.xml": {
+  "etag": "\"1797080816-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:06:56 GMT"
+ },
+ "https://kashmirobserver.net/feed/": {
+  "etag": "\"af8ebe1156966d9c5a0b2a498585e132\"",
+  "last_modified": "Sat, 12 Dec 2026 10:57:59 GMT"
+ },
+ "https://kashmirtimes.com/feed": {
+  "etag": "W/\"2fb978-kyk5j11Z5zlkmSafFxmBJm/PdVs\""
+ },
+ "https://katowice.wyborcza.pl/pub/rss/katowice.xml": {
+  "last_modified": "Sat, 12 Dec 2026 12:40:53 GMT"
+ },
+ "https://kauno.diena.lt/rss": {
+  "etag": "W/\"1792065411\"",
+  "last_modified": "Thu, 15 Oct 2026 11:56:51 GMT"
+ },
+ "https://kibrisgazetesi.com/feed/": {
+  "etag": "W/\"18c39fca065bd3a0aa7910be2d8e860f\"",
+  "last_modified": "Sat, 12 Dec 2026 12:25:59 GMT"
+ },
+ "https://kielce.wyborcza.pl/pub/rss/kielce.xml": {
+  "last_modified": "Fri, 11 Dec 2026 19:19:53 GMT"
+ },
+ "https://klassekampen.no/rss": {
+  "etag": "W/\"7329f-gCqf56XyuNRuuLL07Jn0W3BLnSA\""
+ },
+ "https://kohajone.com/rss": {
+  "etag": "\"00865d72058e8e494593fc813a5d29ee\"",
+  "last_modified": "Sat, 12 Dec 2026 13:42:11 GMT"
+ },
+ "https://koorimail.com/feed/": {
+  "etag": "\"023b79b49901a173fcee07aa5bad5f91-gzip\"",
+  "last_modified": "Wed, 09 Dec 2026 05:55:57 GMT"
+ },
+ "https://kossev.info/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:48:09 GMT"
+ },
+ "https://krakow.wyborcza.pl/pub/rss/krakow.xml": {
+  "last_modified": "Sat, 12 Dec 2026 12:16:53 GMT"
+ },
+ "https://kronika.ro/rss/kronika_hirek.xml": {
+  "etag": "\"3133-6626f86ddb30c-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:03 GMT"
+ },
+ "https://kurier.at/xml/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:12:03 GMT"
+ },
+ "https://kurierwilenski.lt/feed/": {
+  "etag": "\"b534273c99b06b53864fb74a5d9b3195\"",
+  "last_modified": "Sat, 12 Dec 2026 12:10:00 GMT"
+ },
+ "https://kyivindependent.com/news-archive/rss/": {
+  "etag": "W/\"413e-OLJ4MV4yIkJmesjiDYEUE5/WMsg\""
+ },
+ "https://ladiaria.com.uy/feeds/articulos/": {
+  "last_modified": "Sat, 12 Dec 2026 06:39:32 GMT"
+ },
+ "https://ladiscusion.cl/feed/": {
+  "etag": "W/\"0dad7073267074bd7aaabc116c23f912\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:36 GMT"
+ },
+ "https://laextra.mx/feed/": {
+  "etag": "\"dc5654ceb412d6509495069b1fb9737d\""
+ },
+ "https://lagrandeobserver.com/rss": {
+  "etag": "W/\"b78b4cc6c2d97ba664e88e02bc72daf0\"",
+  "last_modified": "Sat, 12 Dec 2026 04:30:02 GMT"
+ },
+ "https://lahora.gt/feed/": {
+  "etag": "W/\"7f6a20cd42c364bd628c5c0e8c99434c\"",
+  "last_modified": "Sat, 12 Dec 2026 10:30:17 GMT"
+ },
+ "https://lajmi.net/rss": {
+  "etag": "W/\"74a52fda3711e9bd661ed1547362c0e9\""
+ },
+ "https://langleyadvancetimes.com/rss": {
+  "etag": "W/\"cb088d1ee0124a1b2e8eef0eaf0ec86b\"",
+  "last_modified": "Sat, 12 Dec 2026 12:00:07 GMT"
+ },
+ "https://lanouvelletribune.info/feed/": {
+  "etag": "\"e1450306d679099418a0d22723889ea7\""
+ },
+ "https://laopinion.com/rss": {
+  "etag": "W/\"ae1ea6ad3c72b01a19d0f52f9f82ab6a\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:07 GMT"
+ },
+ "https://laopinionaustral.com.ar/sitemaps/sitemaps-googlenews.xml": {
+  "etag": "W/\"de83-66263061b4a00\"",
+  "last_modified": "Fri, 11 Dec 2026 22:15:04 GMT"
+ },
+ "https://laotiantimes.com/feed/": {
+  "etag": "\"47979f50d7f3e840a6399f36f3d8b6f7\"",
+  "last_modified": "Sat, 12 Dec 2026 01:42:00 GMT"
+ },
+ "https://lapatilla.com/feed/": {
+  "etag": "W/\"d165fcc75c33b546fbd0438aaeaf8aa0\"",
+  "last_modified": "Sat, 12 Dec 2026 12:41:56 GMT"
+ },
+ "https://lasnoticiasdemalleco.cl/feed/": {
+  "etag": "\"e53e9ea27a5f5e29e73576849ed540c3\"",
+  "last_modified": "Sat, 12 Dec 2026 12:00:00 GMT"
+ },
+ "https://lasvegassun.com/feeds/headlines/all/": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:57 GMT"
+ },
+ "https://laverdad.com/feed/": {
+  "etag": "\"2e90d93007eefb8fe3e2b074c2ad1f2b\"",
+  "last_modified": "Fri, 11 Dec 2026 20:38:56 GMT"
+ },
+ "https://lavoce.hr/feed": {
+  "etag": "W/\"66fda148a5ceb1710a2b8751dd835d83\"",
+  "last_modified": "Sat, 12 Dec 2026 13:43:17 GMT"
+ },
+ "https://lb.ua/rss/ukr/rss.xml": {
+  "etag": "W/\"43b5d687785dd1:0\"",
+  "last_modified": "Sun, 06 Dec 2026 11:46:18 GMT"
+ },
+ "https://leadership.ng/feed/": {
+  "etag": "W/\"e9d8de2915abe85e298cc2d376c7a728\"",
+  "last_modified": "Sat, 12 Dec 2026 13:03:38 GMT"
+ },
+ "https://lecalame.info/?q=rss.xml": {
+  "etag": "\"1797077593-1\"",
+  "last_modified": "Sat, 12 Dec 2026 12:13:13 GMT"
+ },
+ "https://lecourrier.ch/rss": {
+  "last_modified": "Sat, 12 Dec 2026 12:57:24 GMT"
+ },
+ "https://lecourrier.vn/sitemap_news.xml": {
+  "etag": "\"XCj9Z5i0UcqPdPQ8CiPvBQs1Y8I\""
+ },
+ "https://lefaso.net/spip.php?page=backend": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:01 GMT"
+ },
+ "https://lematinal.bj/feed/": {
+  "etag": "\"06a6e51a449889b4a3b0826587bb1baf-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 11:13:33 GMT"
+ },
+ "https://lenouveaureveil.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 11:00:00 GMT"
+ },
+ "https://lequotidien.lu/feed/": {
+  "last_modified": "Mon, 09 Nov 2026 12:28:52 GMT"
+ },
+ "https://lequotidien.sn/feed/": {
+  "etag": "\"6478f6e9da33d9119a544acbf1222fc5\"",
+  "last_modified": "Sat, 12 Dec 2026 12:19:38 GMT"
+ },
+ "https://lesoleil.sn/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:09:08 GMT"
+ },
+ "https://lestimes.com/?feed=rss2": {
+  "etag": "W/\"a44444478f440fe6fe3325760e3040ac\"",
+  "last_modified": "Sat, 12 Dec 2026 10:29:10 GMT"
+ },
+ "https://letemps.news/feed/": {
+  "etag": "\"eedb9535a82832232470537a3f12e169\"",
+  "last_modified": "Sat, 12 Dec 2026 12:58:17 GMT"
+ },
+ "https://liberecky.denik.cz/rss/vse.xml": {
+  "etag": "W/\"0ebe8843a1b06c05bacac9ed074811a7\""
+ },
+ "https://libertas.mk/feed/": {
+  "etag": "\"37fe4c9ae851a1bca831e1998a2155b8-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:43:58 GMT"
+ },
+ "https://listindiario.com/sitemap-google-news.xml": {
+  "etag": "W/\"e84891499559cbdbd0f5bbee95cae508\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:02 GMT"
+ },
+ "https://lodz.wyborcza.pl/pub/rss/lodz.xml": {
+  "last_modified": "Sat, 12 Dec 2026 09:19:53 GMT"
+ },
+ "https://lokalno.mk/feed/": {
+  "etag": "W/\"e7622a8b3d5df3577d1ed9623bac30ab\"",
+  "last_modified": "Sat, 12 Dec 2026 12:20:59 GMT"
+ },
+ "https://lokshahilive.com/feed/": {
+  "etag": "\"ff31fa8369eae825821671280d6ea530\"",
+  "last_modified": "Sat, 12 Dec 2026 08:46:55 GMT"
+ },
+ "https://lovinmalta.com/feed/": {
+  "etag": "W/\"1c8561022c0c0ee18ced07e39a257898\"",
+  "last_modified": "Sat, 12 Dec 2026 14:00:10 GMT"
+ },
+ "https://lr1.com.br/feed/": {
+  "etag": "W/\"e53e9ea27a5f5e29e73576849ed540c3\"",
+  "last_modified": "Sat, 12 Dec 2026 12:00:00 GMT"
+ },
+ "https://lublin.wyborcza.pl/pub/rss/lublin.xml": {
+  "last_modified": "Fri, 11 Dec 2026 18:16:53 GMT"
+ },
+ "https://madraspioneer.com/rss": {
+  "etag": "W/\"7b425a623fa1556328dc106321befcf7\"",
+  "last_modified": "Fri, 11 Dec 2026 22:39:07 GMT"
+ },
+ "https://magyarnemzet.hu/publicapi/hu/rss/magyar_nemzet/articles": {
+  "last_modified": "Sat, 12 Dec 2026 13:46:37 GMT"
+ },
+ "https://malawi24.com/feed/": {
+  "etag": "\"b4bf465c30b96a7a5eba3e80e17ff9dd\"",
+  "last_modified": "Sat, 12 Dec 2026 10:38:16 GMT"
+ },
+ "https://malijet.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:33 GMT"
+ },
+ "https://maroelamedia.co.za/feed/": {
+  "etag": "\"8bbdea66e6631ef6cac5e8f3c2be6559\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:32 GMT"
+ },
+ "https://matangitonga.to/rss.xml": {
+  "etag": "\"1797072743-1\"",
+  "last_modified": "Sat, 12 Dec 2026 10:52:23 GMT"
+ },
+ "https://matinlibre.com/feed/": {
+  "last_modified": "Mon, 30 Nov 2026 05:10:05 GMT"
+ },
+ "https://media.laregione.ch/files/domains/laregione.ch/rss/rss_home.xml": {
+  "etag": "\"fb60-6627040b78ef0-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:01 GMT"
+ },
+ "https://mediaguinee.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 11:43:02 GMT"
+ },
+ "https://mediaindonesia.com/rss": {
+  "last_modified": "Tue, 17 Nov 2026 19:01:58 GMT"
+ },
+ "https://meduza.io/rss/all": {
+  "last_modified": "Sat, 12 Dec 2026 13:47:52 GMT"
+ },
+ "https://melillahoy.es/feed/": {
+  "etag": "\"590fe3cc1988cb98eebdf2f29b990ea5-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 08:45:25 GMT"
+ },
+ "https://meridianstar.com/rss": {
+  "etag": "W/\"ddbc98db90c1cc85a50c7e8c0b69a06c\"",
+  "last_modified": "Sat, 12 Dec 2026 03:35:09 GMT"
+ },
+ "https://meta.mk/feed/": {
+  "etag": "W/\"76384b4d0ac7448002645517b15c4aae\""
+ },
+ "https://metro.co.uk/feed/": {
+  "etag": "W/\"c331b20e3de08ba6d15ceeb50e690c91\"",
+  "last_modified": "Sat, 12 Dec 2026 13:28:50 GMT"
+ },
+ "https://midi-madagasikara.mg/feed": {
+  "etag": "W/\"5bbc67ffe7b730a03b1211799c983c46\"",
+  "last_modified": "Sat, 12 Dec 2026 03:00:00 GMT"
+ },
+ "https://misionesonline.net/feed/": {
+  "etag": "\"1719a5505fca4e6c9a8c973c607dddeb-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 19:29:52 GMT"
+ },
+ "https://moravskoslezsky.denik.cz/rss/vse.xml": {
+  "etag": "W/\"eb15754cf6a6b8c76ceaed5584b4b5b1\""
+ },
+ "https://nagalandpost.com/feed/": {
+  "etag": "\"d6dba0ac98af1f0d66a545b2cf510248\"",
+  "last_modified": "Sat, 12 Dec 2026 06:18:51 GMT"
+ },
+ "https://nasarijec.ba/feed/": {
+  "etag": "\"30bbea57f15bb17344e38efcb94604b8-gzip\"",
+  "last_modified": "Tue, 08 Dec 2026 08:58:34 GMT"
+ },
+ "https://nation.africa/kenya/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:11 GMT"
+ },
+ "https://nationalpost.com/feed/atom": {
+  "etag": "\"60ae9fe39379bd6e0c3d14089c23ac81\"",
+  "last_modified": "Sat, 31 Oct 2026 00:26:26 GMT"
+ },
+ "https://navabharat.com/?feed=rss2": {
+  "etag": "\"fa1c7b1dd23811b738c9f2a2f70de3ef\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:43 GMT"
+ },
+ "https://navajotimes.com/news-sitemap.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:05:30 GMT"
+ },
+ "https://navbharattimes.indiatimes.com/sitemap/rssfeed.xml": {
+  "etag": "W/\"97df5-2s6oSltqbYoL1ZBBmgztWbZQqro\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:26 GMT"
+ },
+ "https://navpradesh.com/feed/": {
+  "etag": "\"ceaaf3b33b4fc22325ad9b5035d10e7f\"",
+  "last_modified": "Fri, 11 Dec 2026 19:12:19 GMT"
+ },
+ "https://nawanzamana.in/?feed=rss2": {
+  "etag": "\"cfc95dbfd70f8b5142249be4c8183ce7\"",
+  "last_modified": "Fri, 11 Dec 2026 16:08:09 GMT"
+ },
+ "https://necenzurirano.si/rss/site.xml": {
+  "etag": "W/\"6b1d399e-de39\"",
+  "last_modified": "Sat, 12 Dec 2026 12:10:06 GMT"
+ },
+ "https://nelsonstar.com/rss": {
+  "etag": "W/\"480f137632c2ac9980dce3ac2fd8ec9b\"",
+  "last_modified": "Sat, 12 Dec 2026 02:15:34 GMT"
+ },
+ "https://net.hr/feed": {
+  "etag": "W/\"6b1d530b-da72\"",
+  "last_modified": "Sat, 12 Dec 2026 13:58:35 GMT"
+ },
+ "https://netgazeti.ge/feed/": {
+  "etag": "\"46fdf973b1e5578d0a8acaefce8b9dd2\"",
+  "last_modified": "Sat, 12 Dec 2026 13:07:18 GMT"
+ },
+ "https://neueswochenblatt.pl/rss": {
+  "etag": "\"c22563b561feda53f6f4c8a36a93b189\"",
+  "last_modified": "Sat, 12 Dec 2026 11:48:08 GMT"
+ },
+ "https://neweralive.na/feed/": {
+  "etag": "W/\"4a891406cd6a011392dd3b1b8844a256\"",
+  "last_modified": "Sat, 12 Dec 2026 06:51:01 GMT"
+ },
+ "https://news-journal.com/rss": {
+  "etag": "W/\"474b512b976d2fa140a847fb4afa8038\"",
+  "last_modified": "Sat, 12 Dec 2026 11:45:01 GMT"
+ },
+ "https://news.mingpao.com/sitemap/pns.xml": {
+  "etag": "\"8212f1c06c85dd1:0\"",
+  "last_modified": "Sun, 06 Dec 2026 10:30:03 GMT"
+ },
+ "https://newsday.co.zw/feed/": {
+  "etag": "W/\"63c1cc7544470e09d8a754e3a63a43e1\"",
+  "last_modified": "Sat, 12 Dec 2026 12:57:09 GMT"
+ },
+ "https://newsfeed.zeit.de/index": {
+  "last_modified": "Sat, 12 Dec 2026 13:08:52 GMT"
+ },
+ "https://newsmada.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 04:52:39 GMT"
+ },
+ "https://newsmaker.md/ru/feed": {
+  "etag": "\"06dcf3c10696b32e1fbd7dd8da40032a\"",
+  "last_modified": "Sat, 12 Dec 2026 12:55:45 GMT"
+ },
+ "https://nezavisen.mk/feed/": {
+  "etag": "W/\"6a74e5a63bc16f31df6a2ef3c2015876\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:29 GMT"
+ },
+ "https://nhandan.vn/rss/home.rss": {
+  "etag": "ea74f1008343c220fbf7132c5626a0af"
+ },
+ "https://nigerianobservernews.com/rss": {
+  "etag": "W/\"a98d43eac6eb3f4afed01fbda214e35d\"",
+  "last_modified": "Fri, 11 Dec 2026 10:55:31 GMT"
+ },
+ "https://nirvaynews.com/feed/": {
+  "etag": "\"57b75135df4f7c004a615e865932f688\""
+ },
+ "https://nishkarsha.com/?feed=rss2": {
+  "etag": "\"c2692972ca4111a89a0305ba9eed45c9\"",
+  "last_modified": "Fri, 11 Dec 2026 10:01:30 GMT"
+ },
+ "https://nordnews.md/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 12:42:42 GMT"
+ },
+ "https://noticiasdechiapas.com.mx/feed/": {
+  "etag": "\"07a41d8dc486e44bcdfa3e1d8e890354-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 17:36:24 GMT"
+ },
+ "https://novamakedonija.com.mk/feed/": {
+  "etag": "W/\"984c55523a5c5df71a925dcfc07e6704\"",
+  "last_modified": "Sat, 12 Dec 2026 13:24:01 GMT"
+ },
+ "https://novayagazeta.eu/feed/rss": {
+  "last_modified": "Sat, 12 Dec 2026 12:42:06 GMT"
+ },
+ "https://nowgrenada.com/feed/": {
+  "etag": "\"d5ebd48a016f8aaae2a6786434e6b94a-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 22:31:19 GMT"
+ },
+ "https://nv.ua/ukr/rss/all.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:12:20 GMT"
+ },
+ "https://nyugatijelen.com/rss.xml": {
+  "etag": "\"1797083862\"",
+  "last_modified": "Sat, 12 Dec 2026 13:57:42 GMT"
+ },
+ "https://oblgazeta.ru/feed/": {
+  "etag": "W/\"9b83143d813769ecf332482497e7441d\"",
+  "last_modified": "Sat, 12 Dec 2026 12:35:09 GMT"
+ },
+ "https://observador.pt/feed/": {
+  "etag": "W/\"5bc59be2c8b36901268b8c8bf80a83d2\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:38 GMT"
+ },
+ "https://observer.ug/feed/": {
+  "etag": "W/\"5db97eaa118d2b5ba038363a7d13b702\"",
+  "last_modified": "Fri, 11 Dec 2026 17:00:51 GMT"
+ },
+ "https://odia.ig.com.br/_conteudo/ultimas-noticias/rss.xml": {
+  "etag": "W/\"6b1d46b5-2fd72\"",
+  "last_modified": "Sat, 12 Dec 2026 13:05:57 GMT"
+ },
+ "https://oglobo.globo.com/rss/oglobo": {
+  "etag": "W/\"3b37f555d037ef64d69961255846480f8afd01cb\""
+ },
+ "https://oimparcial.com.br/feed/": {
+  "etag": "W/\"6f1f6764fc08c6a3fe6dc6b0816bcbb2\"",
+  "last_modified": "Sat, 12 Dec 2026 00:41:44 GMT"
+ },
+ "https://okdiario.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:42 GMT"
+ },
+ "https://okno.mk/feed": {
+  "etag": "\"acfb12158f505716792e0c0b5c5e487d\"",
+  "last_modified": "Sat, 12 Dec 2026 14:00:33 GMT"
+ },
+ "https://oko.press/feed": {
+  "etag": "W/\"3370f-kdcHzhgKYV5KzvFPZHN+05NAUy0\""
+ },
+ "https://olomoucky.denik.cz/rss/vse.xml": {
+  "etag": "W/\"9cfeab905074f3e0edd663d0710583b6\""
+ },
+ "https://olsztyn.wyborcza.pl/pub/rss/olsztyn.xml": {
+  "last_modified": "Sat, 12 Dec 2026 11:45:53 GMT"
+ },
+ "https://olympiobima.gr/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:40:17 GMT"
+ },
+ "https://online.le.ee/feed/": {
+  "etag": "\"0e08a1c7a084a84b7db030e11e73bb64\"",
+  "last_modified": "Sat, 12 Dec 2026 10:42:31 GMT"
+ },
+ "https://opais.co.mz/feed/": {
+  "etag": "\"489591b951a09bb219b35f509936503c\"",
+  "last_modified": "Sat, 12 Dec 2026 13:01:19 GMT"
+ },
+ "https://opiniaogoias.com.br/feed": {
+  "etag": "W/\"2614c7085304d6bfc709abb810909813\"",
+  "last_modified": "Fri, 11 Dec 2026 17:04:09 GMT"
+ },
+ "https://opole.wyborcza.pl/pub/rss/opole.xml": {
+  "last_modified": "Wed, 09 Dec 2026 04:54:09 GMT"
+ },
+ "https://osetubalense.com/feed/": {
+  "etag": "\"0a921c6698a33d269d325676752484a5\"",
+  "last_modified": "Fri, 11 Dec 2026 20:00:52 GMT"
+ },
+ "https://ottawacitizen.com/feed/atom": {
+  "etag": "\"be2d7fbbb58b37e20319baae57834b51\"",
+  "last_modified": "Sat, 05 Dec 2026 03:30:18 GMT"
+ },
+ "https://pakobserver.net/feed/": {
+  "etag": "\"3fb662d7e870740603ab2ffc1b1e39a7\"",
+  "last_modified": "Sat, 12 Dec 2026 13:05:59 GMT"
+ },
+ "https://parichaytimes.info/feed/": {
+  "etag": "\"af934c6d76385cce258a15210a470690\"",
+  "last_modified": "Fri, 11 Dec 2026 11:15:03 GMT"
+ },
+ "https://partner-feeds.beta.20min.ch/rss/20minuten": {
+  "etag": "W/\"1a286-VbgaxPZFbLX0C/LTaFnLOrGPwWs\""
+ },
+ "https://partner-feeds.lessentiel.lu/rss/lessentiel-fr": {
+  "etag": "W/\"1101b-pEGtivXDyLxbMjf08MBiASLpsJE\""
+ },
+ "https://partner-feeds.publishing.tamedia.ch/rss/tagesanzeiger/front": {
+  "etag": "W/\"f2f1-5qpVF+ngeD0hPoKb9oqj67wCD9s\""
+ },
+ "https://pelop.gr/feed/gn": {
+  "last_modified": "Sat, 12 Dec 2026 14:00:33 GMT"
+ },
+ "https://periodicocorreo.com.mx/rss/feed.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:03:42 GMT"
+ },
+ "https://plusinfo.mk/feed/": {
+  "etag": "\"4f43-6627040a52f74\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:00 GMT"
+ },
+ "https://plzensky.denik.cz/rss/vse.xml": {
+  "etag": "W/\"f873084cddcf61cfdb1f91c10ac29006\""
+ },
+ "https://portalb.mk/feed/": {
+  "etag": "W/\"3f207f920ecd76649b1ad1bbd09aa9b9-br\"",
+  "last_modified": "Sat, 12 Dec 2026 13:12:08 GMT"
+ },
+ "https://portlandtribune.com/rss": {
+  "etag": "W/\"da4a5707b19c07b1bcbde87f0a6d5d78\"",
+  "last_modified": "Fri, 11 Dec 2026 22:34:39 GMT"
+ },
+ "https://poznan.wyborcza.pl/pub/rss/poznan.xml": {
+  "last_modified": "Sat, 12 Dec 2026 07:21:53 GMT"
+ },
+ "https://prabhanews.com/feed/": {
+  "etag": "\"7a1b204aa206d28650a0488bc559f678\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:33 GMT"
+ },
+ "https://prachatai.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 04:51:53 GMT"
+ },
+ "https://pragativadi.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:07:36 GMT"
+ },
+ "https://prishtinainsight.com/rss": {
+  "etag": "W/\"3b97cf2d0bdee37c7b6d1775b5460bff\"",
+  "last_modified": "Fri, 11 Dec 2026 15:30:55 GMT"
+ },
+ "https://publish.tribuneindia.com/newscategory/india/feed/": {
+  "etag": "W/\"d63655dfe13da9c6d0ca56d5d3e8daf3\"",
+  "last_modified": "Sat, 12 Dec 2026 11:42:52 GMT"
+ },
+ "https://pudhari.news/news_sitemap.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:00 GMT"
+ },
+ "https://radarbekasi.id/feed/": {
+  "etag": "W/\"c0de21eb35f949377c2b97415c0e13e1\"",
+  "last_modified": "Sat, 12 Dec 2026 12:34:34 GMT"
+ },
+ "https://radom.wyborcza.pl/pub/rss/radom.xml": {
+  "last_modified": "Fri, 11 Dec 2026 16:20:53 GMT"
+ },
+ "https://rasunetul.ro/rss.xml": {
+  "etag": "\"1797084184-0-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 14:03:04 GMT"
+ },
+ "https://reddeeradvocate.com/rss": {
+  "etag": "W/\"8e7461885b78f74dc2d16707f99a42bb\"",
+  "last_modified": "Sat, 12 Dec 2026 12:30:15 GMT"
+ },
+ "https://reporteri.net/feed": {
+  "etag": "\"37b869d193ee5530e9eb17118964cf1c-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 21:32:18 GMT"
+ },
+ "https://republika.mk/feed/": {
+  "etag": "W/\"3f8d1442d63acf2471aebbfd8f776262\"",
+  "last_modified": "Sat, 12 Dec 2026 13:43:44 GMT"
+ },
+ "https://resalat-news.com/rss": {
+  "etag": "\"9f35b9800436e2af7711a0d61059ee09\"",
+  "last_modified": "Sat, 12 Dec 2026 05:57:20 GMT"
+ },
+ "https://rethnea.gr/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:00:00 GMT"
+ },
+ "https://revelstokereview.com/rss": {
+  "etag": "W/\"7e6972437ce4c95c3067924b8fbd7111\"",
+  "last_modified": "Sat, 12 Dec 2026 02:16:00 GMT"
+ },
+ "https://risingkashmir.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 10:53:50 GMT"
+ },
+ "https://ropravda.ru/feed/": {
+  "etag": "\"ddc8d0e54fa7e76d16d8bb802db1515b\"",
+  "last_modified": "Fri, 11 Dec 2026 12:25:48 GMT"
+ },
+ "https://rp-online.de/nrw/staedte/duesseldorf/feed.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:43 GMT"
+ },
+ "https://rzeszow.wyborcza.pl/pub/rss/rzeszow.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:15:53 GMT"
+ },
+ "https://saharamedias.net/feed/": {
+  "etag": "\"49c5fa8c2c0b7583ab4fb019752ce066-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:20 GMT"
+ },
+ "https://sampi.net.br/sitemap-news.xml": {
+  "etag": "\"3730e-6626f9656f466-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:23 GMT"
+ },
+ "https://sanjevani.com/feed/": {
+  "etag": "\"4d741e8e44db23ee4034e9c19d3be280\"",
+  "last_modified": "Sat, 12 Dec 2026 09:31:57 GMT"
+ },
+ "https://sanjhikhabar.com/feed/": {
+  "etag": "W/\"912179a9320f02c79fbbbaace09ed50c\"",
+  "last_modified": "Wed, 09 Dec 2026 15:59:32 GMT"
+ },
+ "https://sanmarg.in/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:03:18 GMT"
+ },
+ "https://saudigazette.com.sa/sitemaps/news_sitemap.xml": {
+  "etag": "W/\"4976cbf3c3fccb90b6964c0d26650e3f\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:04 GMT"
+ },
+ "https://seattlemedium.com/feed/": {
+  "etag": "\"7ed4ee80d4871d39e39140352f15215f\"",
+  "last_modified": "Fri, 11 Dec 2026 19:58:59 GMT"
+ },
+ "https://sierraloaded.sl/rss": {
+  "etag": "\"f6afcc895d6f8020910b974c35ad38db\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:48 GMT"
+ },
+ "https://slovenskenovice.delo.si/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:05:00 GMT"
+ },
+ "https://smokymountainnews.com/feed/": {
+  "etag": "W/\"0c8bda5d086e5da10d94b28607723c0c\"",
+  "last_modified": "Fri, 11 Dec 2026 15:56:05 GMT"
+ },
+ "https://snoop.ro/rss": {
+  "etag": "W/\"4caf361560270406067f667b6b567859\"",
+  "last_modified": "Fri, 11 Dec 2026 13:42:11 GMT"
+ },
+ "https://sol.iol.pt/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:58:37 GMT"
+ },
+ "https://somalilandstandard.com/feed/": {
+  "etag": "\"a91e67c862c4c0b160d66832b9e8ad9e-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 10:46:25 GMT"
+ },
+ "https://sonara.net/feed/": {
+  "etag": "W/\"fa227bf11717a7b9ddd7dbfaa6daefa1\"",
+  "last_modified": "Sat, 12 Dec 2026 13:06:21 GMT"
+ },
+ "https://spotmedia.ro/feed": {
+  "etag": "W/\"b1f42f5a35fdf0f193b1d5d6907d23d4\"",
+  "last_modified": "Sat, 12 Dec 2026 12:08:48 GMT"
+ },
+ "https://srpskainfo.com/feed/": {
+  "etag": "\"99e140e11c49a9d5e76182443947e4d5\"",
+  "last_modified": "Sat, 12 Dec 2026 13:57:38 GMT"
+ },
+ "https://starofmysore.com/feed/": {
+  "etag": "\"82f22c0d0762694360256805022b7a63-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:00 GMT"
+ },
+ "https://stluciatimes.com/feed/": {
+  "etag": "\"ee3dd5ca820f67a07cb3e0fc7a925c4d\"",
+  "last_modified": "Sat, 12 Dec 2026 00:34:07 GMT"
+ },
+ "https://sudantribune.net/feed/": {
+  "etag": "\"486e4bc6ff683ea1c93831f89cc95685\"",
+  "last_modified": "Sat, 12 Dec 2026 12:11:43 GMT"
+ },
+ "https://supernowosci24.pl/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 12:35:07 GMT"
+ },
+ "https://surreynowleader.com/rss": {
+  "etag": "W/\"4d30d2de9e90f296de69e3a6ef223aa4\"",
+  "last_modified": "Sat, 12 Dec 2026 06:23:09 GMT"
+ },
+ "https://szczecin.wyborcza.pl/pub/rss/szczecin.xml": {
+  "last_modified": "Sat, 12 Dec 2026 05:51:53 GMT"
+ },
+ "https://taasir.com/feed/": {
+  "etag": "\"0dadb5ebb94c40630ed2c9db4f121328\"",
+  "last_modified": "Sat, 12 Dec 2026 12:23:37 GMT"
+ },
+ "https://taifaleo.nation.co.ke/feed/": {
+  "etag": "\"2ae03208a82e68ac39bee7de18dfe135-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 09:57:28 GMT"
+ },
+ "https://taz.de/rss.xml": {
+  "etag": "\"6632e-6626f76b643d4\"",
+  "last_modified": "Sat, 12 Dec 2026 13:05:32 GMT"
+ },
+ "https://telanganatoday.com/rss": {
+  "etag": "\"9f7063a42ad3284204b82aaedf18e30f-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:08:45 GMT"
+ },
+ "https://telegrafi.com/feeds/feed.rss": {
+  "etag": "\"727f7228cd5834445e754855f88ab86c\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:43 GMT"
+ },
+ "https://telex.hu/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:14 GMT"
+ },
+ "https://telquel.ma/rss": {
+  "etag": "W/\"0064db2834ebbb44d6b5860c65fb27a8\"",
+  "last_modified": "Fri, 11 Dec 2026 20:16:43 GMT"
+ },
+ "https://tengrinews.kz/sitemap_ru.xml": {
+  "last_modified": "Saturday, 12-Dec-2026 13:17:59 GMT"
+ },
+ "https://tetovasot.com/feed/": {
+  "etag": "\"100045dc81cb942dc1e85cb3c0d1b0ed-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 08:57:43 GMT"
+ },
+ "https://thebhutanese.bt/feed/": {
+  "etag": "\"335c4e603a055b161e9d51950490e7b7\"",
+  "last_modified": "Mon, 07 Dec 2026 10:40:43 GMT"
+ },
+ "https://thechronicle.com.gh/feed/": {
+  "etag": "\"b29a33d2f2d03456a4117f3bb8d9f414\"",
+  "last_modified": "Fri, 11 Dec 2026 19:34:40 GMT"
+ },
+ "https://thehill.com/feed/": {
+  "etag": "W/\"a0c430a2dff9022180ec20b8d7e14afe\"",
+  "last_modified": "Sat, 12 Dec 2026 13:37:52 GMT"
+ },
+ "https://theislandsun.com.sb/feed/": {
+  "etag": "\"2169cd49e129d8d3545190f60b567b91\"",
+  "last_modified": "Sat, 12 Dec 2026 13:01:43 GMT"
+ },
+ "https://thenightly.com.au/rss": {
+  "etag": "W/\"20c3b-G1b1sQlPPQhL3GkWYHD1qhDEltU\""
+ },
+ "https://theoutlookonline.com/rss": {
+  "etag": "W/\"a5d375f4f5c86c622f3fa4c1371f30c4\"",
+  "last_modified": "Sat, 12 Dec 2026 07:15:10 GMT"
+ },
+ "https://thepoint.gm/posts/rss/xml": {
+  "etag": "W/\"53e3876f7e31bfd4fd81d2a77607b839\""
+ },
+ "https://theprovince.com/feed/atom": {
+  "etag": "\"0403cb81fe71fc3dbd7e62bb777dda1e\"",
+  "last_modified": "Sat, 12 Dec 2026 05:19:54 GMT"
+ },
+ "https://thescoop.co/feed/": {
+  "etag": "W/\"a4363e83c9975df0b2600167d925a580\"",
+  "last_modified": "Mon, 07 Dec 2026 08:18:24 GMT"
+ },
+ "https://thesun.ng/rss": {
+  "etag": "W/\"db04cbe873da40ec28c7916954f6c7ec\"",
+  "last_modified": "Sat, 12 Dec 2026 12:22:23 GMT"
+ },
+ "https://thevoiceslu.com/feed/": {
+  "etag": "W/\"27710ac1ce56b80557fbbce919868111\"",
+  "last_modified": "Sat, 12 Dec 2026 00:26:17 GMT"
+ },
+ "https://thewest.com.au/rss": {
+  "etag": "W/\"1dbd0-4j58IOOUqzoT6f/0phaMsmWNbU4\""
+ },
+ "https://thewillnews.com/feed/": {
+  "etag": "W/\"fbca3dc5f887790fc865c110c81c17c0\""
+ },
+ "https://times.co.sz/feed/": {
+  "etag": "\"f0a54961ab9de1f154b1ce5030286e1e-gzip\""
+ },
+ "https://tj.news/category/moncton-miramichi/feed.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:12:23 GMT"
+ },
+ "https://togopresse.tg/feed/": {
+  "etag": "\"75f8b265a6d3e1e04ac570a62155a5f2\"",
+  "last_modified": "Fri, 11 Dec 2026 17:44:18 GMT"
+ },
+ "https://torun.wyborcza.pl/pub/rss/torun.xml": {
+  "last_modified": "Sat, 12 Dec 2026 11:18:53 GMT"
+ },
+ "https://toz.su/rss": {
+  "last_modified": "Mon, 20 Jul 2026 05:42:39 GMT"
+ },
+ "https://triblive.com/feed/": {
+  "etag": "W/\"9b59117069ada2c5477561b6fa7b45b0\"",
+  "last_modified": "Sat, 12 Dec 2026 11:30:00 GMT"
+ },
+ "https://tribunacampeche.com/feed/": {
+  "etag": "W/\"a47dcf11fa5dcd6eb626c04b95f32420\"",
+  "last_modified": "Sat, 12 Dec 2026 05:23:39 GMT"
+ },
+ "https://tribunademexico.com/feed/": {
+  "etag": "\"57afd7cfb3c86f56e6b29f35a87b32b4-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 02:45:02 GMT"
+ },
+ "https://tribunadonorte.com.br/feed/": {
+  "etag": "\"2c7bd9a8baefc79b6f308072fd471b39\"",
+  "last_modified": "Sat, 12 Dec 2026 13:11:45 GMT"
+ },
+ "https://tribune.com.pk/feed/home": {
+  "last_modified": "Sat, 12 Dec 2026 13:39:39 GMT"
+ },
+ "https://tribuneonlineng.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 11:46:03 GMT"
+ },
+ "https://trojmiasto.wyborcza.pl/pub/rss/trojmiasto.xml": {
+  "last_modified": "Sat, 12 Dec 2026 12:01:48 GMT"
+ },
+ "https://tuairisc.ie/feed/": {
+  "etag": "W/\"723446a192e270f4645a9ccbd4e6a17e\"",
+  "last_modified": "Sat, 12 Dec 2026 05:45:29 GMT"
+ },
+ "https://union.sonapresse.com/rss.xml": {
+  "etag": "\"1797075660-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 11:41:00 GMT"
+ },
+ "https://ustecky.denik.cz/rss/vse.xml": {
+  "etag": "W/\"55c3bbb832c955172d55dcb1eab41f5f\""
+ },
+ "https://valor.globo.com/rss/valor": {
+  "etag": "W/\"d967f371a8952e5675e0337c0e32e7f8f91f0576\""
+ },
+ "https://vancouversun.com/feed/atom": {
+  "etag": "\"ca26a3b3946a009456a0ad6e5b1ca7bb\"",
+  "last_modified": "Sat, 05 Dec 2026 01:00:29 GMT"
+ },
+ "https://ve.lt/rss": {
+  "etag": "\"1797081349-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:49 GMT"
+ },
+ "https://vecer.com/sitemaps/articles.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:14 GMT"
+ },
+ "https://vedomosti.ru/rss/articles": {
+  "etag": "W/\"6b1d3b16-43752\"",
+  "last_modified": "Sat, 12 Dec 2026 12:16:22 GMT"
+ },
+ "https://veja.abril.com.br/ultimas-noticias/rss": {
+  "etag": "W/\"778d08221fec54c97fd3ae2c93ba9bcb\"",
+  "last_modified": "Sat, 12 Dec 2026 13:04:10 GMT"
+ },
+ "https://vietnamnet.vn/home.rss": {
+  "etag": "W/\"134415547718224218\""
+ },
+ "https://vietnamnews.vn/rss/politics-laws.rss": {
+  "etag": "\"_ZjPBniViR60ye2-jUmGI-2kL8A\""
+ },
+ "https://washingtoncitypaper.com/feed/": {
+  "etag": "W/\"09fdfdb7cf0eaa5a8533ee151b9e65b9\"",
+  "last_modified": "Fri, 11 Dec 2026 22:07:21 GMT"
+ },
+ "https://wayka.pe/feed/": {
+  "etag": "W/\"f6ec40ddfa47041d5d965f6136253f13\"",
+  "last_modified": "Mon, 07 Dec 2026 22:24:07 GMT"
+ },
+ "https://wiadomosci.onet.pl/.feed": {
+  "etag": "\"7666-729c177cc7356871\""
+ },
+ "https://wpolityce.pl/rss/polityka.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:38 GMT"
+ },
+ "https://wroclaw.wyborcza.pl/pub/rss/wroclaw.xml": {
+  "last_modified": "Sat, 12 Dec 2026 11:36:48 GMT"
+ },
+ "https://www.20minutes.fr/feeds/rss-une.xml": {
+  "etag": "W/\"ae352e4909936577e8a68971121de46c\"",
+  "last_modified": "Sat, 12 Dec 2026 13:01:02 GMT"
+ },
+ "https://www.20minutos.es/rss/": {
+  "etag": "W/\"dc6b2757dd982f827bbbb9d279260606\"",
+  "last_modified": "Sat, 12 Dec 2026 13:45:04 GMT"
+ },
+ "https://www.24haubenin.info/spip.php?page=backend": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:01 GMT"
+ },
+ "https://www.7iber.com/feed/": {
+  "etag": "W/\"d2d9b3d380bf69833462d56c28389533\"",
+  "last_modified": "Thu, 10 Dec 2026 10:13:15 GMT"
+ },
+ "https://www.aajkaal.in/rss.xml": {
+  "etag": "W/\"222ea1-6626f60770fc1\"",
+  "last_modified": "Sat, 12 Dec 2026 12:59:19 GMT"
+ },
+ "https://www.aargauerzeitung.ch/aargau.rss": {
+  "etag": "W/\"864e-F4iUrifJ6F5E9rvweHOkHDsgodk\""
+ },
+ "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"5e189-HoOXjTUGfMoHbO2PpDhvP9jt03I\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:04 GMT"
+ },
+ "https://www.abendzeitung-muenchen.de/storage/rss/rss/muenchen-news-abendzeitung.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:10:26 GMT"
+ },
+ "https://www.acadienouvelle.com/feed/": {
+  "etag": "\"6e9b141238f435fffbb6e7fa85f3f1c8\"",
+  "last_modified": "Sat, 12 Dec 2026 11:52:47 GMT"
+ },
+ "https://www.ad.nl/home/rss.xml": {
+  "etag": "W/\"0f610c47c43bfdb21d33d064534bfddf9\""
+ },
+ "https://www.ad.nl/utrecht/rss.xml": {
+  "etag": "W/\"0da3c3cac6fc47e28f5cac0f896379cf5\""
+ },
+ "https://www.adiac-congo.com/rss.xml": {
+  "etag": "\"1797081685-1\"",
+  "last_modified": "Sat, 12 Dec 2026 13:21:25 GMT"
+ },
+ "https://www.adn.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"2d3f0-STXm6eLQ/URRyDDwl5V+jByL6ps\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:36 GMT"
+ },
+ "https://www.africaguinee.com/feed/": {
+  "etag": "W/\"a5e416874428ef9a07ddfa926b601e7b\"",
+  "last_modified": "Sat, 12 Dec 2026 12:38:18 GMT"
+ },
+ "https://www.agazeta.com.br/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:07 GMT"
+ },
+ "https://www.agniban.com/rss": {
+  "etag": "W/\"62ce-6626f87243761\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:08 GMT"
+ },
+ "https://www.ahdath.info/rss": {
+  "etag": "W/\"5a48cbc7a89e76c4926b6cc31ed42581\"",
+  "last_modified": "Sat, 12 Dec 2026 13:06:38 GMT"
+ },
+ "https://www.al-jazirah.com/rss/ln.xml": {
+  "last_modified": "Fri, 11 Dec 2026 02:28:38 GMT"
+ },
+ "https://www.al-madina.com/rss/feed": {
+  "last_modified": "Sat, 12 Dec 2026 12:11:17 GMT"
+ },
+ "https://www.al.com/arc/outboundfeeds/google-news-feed/": {
+  "etag": "W/\"e1001-SRPx7GbhlfZraMKBLuUah66vT04\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:39 GMT"
+ },
+ "https://www.alanba.com.kw/alanba_rssfeed/kuwait-news.xml": {
+  "etag": "W/\"80c2e2e71f8add1:0\"",
+  "last_modified": "Sat, 12 Dec 2026 10:02:33 GMT"
+ },
+ "https://www.aleqt.com/sitemaps/newsSitemap.xml": {
+  "etag": "W/\"6b1d47af-22252\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:07 GMT"
+ },
+ "https://www.aletihad.ae/feed.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:03 GMT"
+ },
+ "https://www.almodon.com/rss": {
+  "etag": "W/\"2be0d-MwPMccJytdSj0PK1yvRxHeL8XlY\""
+ },
+ "https://www.alo.rs/sitemap/google-news-sitemap.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:22:01 GMT"
+ },
+ "https://www.alquds.com/rss": {
+  "etag": "W/\"bd726cc1be48fb0ae281c31178bee80a\"",
+  "last_modified": "Sat, 12 Dec 2026 13:06:11 GMT"
+ },
+ "https://www.alraimedia.com/rssFeed/0": {
+  "last_modified": "Sat, 12 Dec 2026 11:01:17 GMT"
+ },
+ "https://www.altoonamirror.com/rss": {
+  "etag": "\"8cbd61202a24a2eaa7b2c480eb81372b-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 05:22:21 GMT"
+ },
+ "https://www.alwatan.com.sa/rssFeed/18": {
+  "last_modified": "Sat, 12 Dec 2026 12:31:42 GMT"
+ },
+ "https://www.alwihdainfo.com/rss/": {
+  "etag": "W/\"162fd-UoDrDqwj1WSkLvFJZ+63MbahoZE\""
+ },
+ "https://www.ambito.com/rss/pages/home.xml": {
+  "etag": "\"dd6ef8a9f1fde6b0ffa1d6e512a7e6d3\"",
+  "last_modified": "Sat, 12 Dec 2026 12:49:26 GMT"
+ },
+ "https://www.andhrajyothy.com/sitemaps/news-sitemap.xml": {
+  "etag": "W/\"b1df7c7db85e97b48ab503f33f5cd3db\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:29 GMT"
+ },
+ "https://www.arabnews.com/rss": {
+  "last_modified": "Fri, 11 Dec 2026 20:30:46 GMT"
+ },
+ "https://www.arcinfo.ch/news-sitemap.xml": {
+  "etag": "W/\"47399a1d3d7e4785363bb20918f649f6-gzip\""
+ },
+ "https://www.asahi.com/rss/asahi/newsheadlines.rdf": {
+  "etag": "W/\"6b1d4fa0-52d1\"",
+  "last_modified": "Sat, 12 Dec 2026 13:44:00 GMT"
+ },
+ "https://www.asbeiras.pt/rss": {
+  "etag": "\"da1363cd6f4ffbe7ba337b5af7a8c11a\"",
+  "last_modified": "Sat, 12 Dec 2026 13:42:21 GMT"
+ },
+ "https://www.asomiyapratidin.in/rss": {
+  "last_modified": "Sat, 12 Dec 2026 12:58:46 GMT"
+ },
+ "https://www.aspentimes.com/rss": {
+  "etag": "\"5179d627c495f776d8370df60babd958-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 07:13:17 GMT"
+ },
+ "https://www.avozdetrasosmontes.pt/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 12:49:36 GMT"
+ },
+ "https://www.avvir.no/feed/": {
+  "etag": "\"60d9fc1be9bed6b9c956dec0e74c2464-gzip\""
+ },
+ "https://www.bainbridgereview.com/rss": {
+  "etag": "W/\"076157f20debc13d3ef5595983e3fa1a\"",
+  "last_modified": "Fri, 11 Dec 2026 22:30:49 GMT"
+ },
+ "https://www.balkanweb.com/feed/": {
+  "etag": "W/\"233791599a644295bb552c9677666e80\"",
+  "last_modified": "Sat, 12 Dec 2026 13:12:07 GMT"
+ },
+ "https://www.bama.hu/publicapi/hu/rss/bama/articles": {
+  "last_modified": "Sat, 12 Dec 2026 13:39:17 GMT"
+ },
+ "https://www.bangkokpost.com/rss/data/topstories.xml": {
+  "etag": "W/\"15e5-6626fc4225a80\"",
+  "last_modified": "Sat, 12 Dec 2026 13:27:11 GMT"
+ },
+ "https://www.barlavento.pt/feed/": {
+  "last_modified": "Fri, 11 Dec 2026 20:37:56 GMT"
+ },
+ "https://www.barometern.se/feeds/feed.xml": {
+  "etag": "W/\"118be-UI8B5zLbKGd6GwEPWoMu3NauWXY\""
+ },
+ "https://www.barossaleader.com/rss/": {
+  "etag": "W/\"4676-ESZXur68atmLYjouWmQifhTItQo\""
+ },
+ "https://www.bd.nl/den-bosch/rss.xml": {
+  "etag": "W/\"0566d05b4ddd164c393d048e351ce690b\""
+ },
+ "https://www.berliner-zeitung.de/feed.xml": {
+  "etag": "W/\"15e49-B12gphxHO2nM/5cbHGxPq7Aam+M\""
+ },
+ "https://www.berlingske.dk/content/rss": {
+  "etag": "\"hmq4f1xolb8ne\""
+ },
+ "https://www.berria.eus/uploads/feeds/feed_berria_eu.xml": {
+  "etag": "W/\"6b1d4eb5-12971\"",
+  "last_modified": "Sat, 12 Dec 2026 13:40:05 GMT"
+ },
+ "https://www.bijeljina.org/novosti/rss.html": {
+  "etag": "\"70ff5bcdf91948976132e0521f0cdd8429100864\"",
+  "last_modified": "Sat, 12 Dec 2026 13:40:19 GMT"
+ },
+ "https://www.blackpoolgazette.co.uk/news/rss": {
+  "etag": "W/\"7fde-DbK0lLWOqUy8cNpotINN9+FE/Ys-gzip\""
+ },
+ "https://www.blesk.cz/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:26 GMT"
+ },
+ "https://www.blic.rs/rss/danasnje-vesti": {
+  "etag": "\"22112-e0c6843487f33395\""
+ },
+ "https://www.blick.ch/rss": {
+  "etag": "\"157273288d53c15317cdf00e134fbf9d\"",
+  "last_modified": "Sat, 12 Dec 2026 13:01:47 GMT"
+ },
+ "https://www.blikk.hu/rss-articles.xml": {
+  "etag": "\"5398-6aca6b9351803095\""
+ },
+ "https://www.bndestem.nl/breda/rss.xml": {
+  "etag": "W/\"01b669f00e09b8fd2b4687b3c8e415728\""
+ },
+ "https://www.boon.hu/publicapi/hu/rss/boon/articles": {
+  "last_modified": "Sat, 12 Dec 2026 14:00:55 GMT"
+ },
+ "https://www.bostonglobe.com/arc/outboundfeeds/news-sitemap/?outputType=xml": {
+  "etag": "W/\"17d32-w0zf67dqc5RqSuRKzPaweYJVphA\"",
+  "last_modified": "Sat, 12 Dec 2026 13:47:13 GMT"
+ },
+ "https://www.bournemouthecho.co.uk/news/rss/": {
+  "etag": "\"7aa22e1fd9c479c65be6e92f4641712d\"",
+  "last_modified": "Sat, 12 Dec 2026 13:55:09 GMT"
+ },
+ "https://www.brecorder.com/feeds/latest-news": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:25 GMT"
+ },
+ "https://www.bt.dk/news-sitemap.xml": {
+  "etag": "\"cstc51zn5n54rs\""
+ },
+ "https://www.bt.se/feeds/feed.xml": {
+  "etag": "W/\"101eb-bKGW6W5jv+IQ6t/LPVRoXz8/048\""
+ },
+ "https://www.bunburymail.com.au/rss.xml": {
+  "last_modified": "Mon, 07 Dec 2026 23:53:42 GMT"
+ },
+ "https://www.business-gazeta.ru/rss.xml": {
+  "etag": "W/\"6b1d498a-110150\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:02 GMT"
+ },
+ "https://www.businessdailyafrica.com/service/rss/bd/1939132/feed.rss": {
+  "last_modified": "Wed, 02 Dec 2026 10:47:57 GMT"
+ },
+ "https://www.businesstimes.com.sg/rss/top-stories": {
+  "etag": "W/\"2367-dNv5vTceGxuWU3RSmfn6EscArSk\""
+ },
+ "https://www.busqueda.com.uy/sitemap-news.xml": {
+  "etag": "W/\"b75b170f3e999c4817db15d97d032b44\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:07 GMT"
+ },
+ "https://www.bz-berlin.de/sitemap-news.xml": {
+  "etag": "W/\"0eb930c8ff3e4386a5519447ec3683873\""
+ },
+ "https://www.bzi.ro/feed": {
+  "etag": "\"6370f31ae55b50ba24178146005a7457\"",
+  "last_modified": "Sat, 12 Dec 2026 13:35:46 GMT"
+ },
+ "https://www.caasimada.net/feed/": {
+  "etag": "\"5c2f39cf14ad74670974637a513a27d9-gzip\""
+ },
+ "https://www.canberratimes.com.au/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 03:31:27 GMT"
+ },
+ "https://www.caymancompass.com/feed/": {
+  "etag": "W/\"4ecf9790122bb9d63247cf8f8fa3613a\"",
+  "last_modified": "Sat, 12 Dec 2026 05:14:34 GMT"
+ },
+ "https://www.cdm.me/feed/": {
+  "etag": "\"e243813311f0ca89330d43e1e05d4a87\"",
+  "last_modified": "Wed, 21 Oct 2026 18:39:04 GMT"
+ },
+ "https://www.cdns.com.tw/feed": {
+  "etag": "\"ce3c3dd568b63348416218fa71c9439b-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:11:29 GMT"
+ },
+ "https://www.centralmaine.com/feed/": {
+  "etag": "W/\"2f7c2fd1c5ff41646cc330e35f30f4c9\"",
+  "last_modified": "Sat, 12 Dec 2026 09:41:08 GMT"
+ },
+ "https://www.centralwesterndaily.com.au/rss.xml": {
+  "last_modified": "Fri, 11 Dec 2026 18:30:00 GMT"
+ },
+ "https://www.chinatimes.com/sitemaps/sitemap_todaynews.xml": {
+  "etag": "W/\"c462a0408266666390a01dfa402e3064\"",
+  "last_modified": "Sat, 12 Dec 2026 13:35:03 GMT"
+ },
+ "https://www.chron.com/sitemap_news.xml": {
+  "etag": "\"l1m8korv3rb7-gzip\""
+ },
+ "https://www.chronicle.gi/rss": {
+  "etag": "\"957cba4a10aae8017cb83023182a1032\"",
+  "last_modified": "Sat, 12 Dec 2026 05:00:43 GMT"
+ },
+ "https://www.cleveland.com/arc/outboundfeeds/google-news-feed/": {
+  "etag": "W/\"d117a-T/PfuRgwwGVvtTNxmhOa9G2nErM\"",
+  "last_modified": "Sat, 12 Dec 2026 13:12:04 GMT"
+ },
+ "https://www.clicanoo.re/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:05:40 GMT"
+ },
+ "https://www.comoresinfos.net/feed/": {
+  "etag": "\"71d523586b57c86d6f91ac926996ff9e\"",
+  "last_modified": "Sat, 12 Dec 2026 08:01:56 GMT"
+ },
+ "https://www.concordmonitor.com/feed/": {
+  "etag": "W/\"a4b184e75553a398ab7d1fc1453e3008\"",
+  "last_modified": "Sat, 12 Dec 2026 13:01:06 GMT"
+ },
+ "https://www.connachttribune.ie/rss": {
+  "etag": "W/\"3310-LBao32vAZj5YLgr2Y8xNoPh/LJI-gzip\""
+ },
+ "https://www.correio24horas.com.br/0000/01/news-sitemap.xml": {
+  "etag": "\"21d7b-ohddyzzs6UQh1sXfK/tOsBlKHAE\""
+ },
+ "https://www.correiobraziliense.com.br/sitemap/map/day/sitemap-news.xml": {
+  "etag": "W/\"0ad54f816271af9276d79a1770df179c\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:09 GMT"
+ },
+ "https://www.corren.se/rss": {
+  "etag": "W/\"460f-pKU9tTpzQof6d6Cflm2F4WzZd00\""
+ },
+ "https://www.cotidianul.ro/feed/": {
+  "etag": "W/\"9c83a1a54ac5fffd334eb196374d4704\"",
+  "last_modified": "Sat, 12 Dec 2026 13:48:57 GMT"
+ },
+ "https://www.cridem.org/rss/actualites.xml": {
+  "etag": "\"1f27-5c0112bb7dc00\"",
+  "last_modified": "Fri, 16 Apr 2021 06:34:24 GMT"
+ },
+ "https://www.critica.com.pa/rss.xml": {
+  "etag": "\"1797076871-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 12:01:11 GMT"
+ },
+ "https://www.cronista.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"9d848-0b5FnsSDBLfpLEV35XVfg9dNURA\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:08 GMT"
+ },
+ "https://www.cuartopoder.mx/feedgooglenews/nacional": {
+  "last_modified": "Sat, 12 Dec 2026 12:46:58 GMT"
+ },
+ "https://www.cuvantul-liber.ro/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:32:41 GMT"
+ },
+ "https://www.daily-mail.co.zm/feed/": {
+  "etag": "\"2127ecd4356dea4dd18ad11835b83f54-gzip\"",
+  "last_modified": "Tue, 10 Nov 2026 15:02:28 GMT"
+ },
+ "https://www.dailyadvertiser.com.au/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 09:46:58 GMT"
+ },
+ "https://www.dailyecho.co.uk/news/rss/": {
+  "etag": "\"b242bd745bb98e68fcdc8748565d4a08\"",
+  "last_modified": "Sat, 12 Dec 2026 12:49:52 GMT"
+ },
+ "https://www.dailyexcelsior.com/feeds.xml": {
+  "etag": "W/\"c04e-OL9dDNhxkwSJEoD+nBr4FNfnxEU\""
+ },
+ "https://www.dailymaverick.co.za/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:46:49 GMT"
+ },
+ "https://www.dailymirror.lk/rss/breaking_news/108": {
+  "last_modified": "Sat, 12 Dec 2026 13:46:08 GMT"
+ },
+ "https://www.dailynewsegypt.com/feed/": {
+  "etag": "W/\"b7aeb7623ba1cd2e2f09bf874f6b93ed\"",
+  "last_modified": "Thu, 10 Dec 2026 12:16:27 GMT"
+ },
+ "https://www.dailysabah.com/rss/home-page": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:39 GMT"
+ },
+ "https://www.dailythanthi.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:51 GMT"
+ },
+ "https://www.dalademokraten.se/feeds/feed.xml": {
+  "etag": "W/\"fd99-baMI8lmFd6w8mypIs32Xu21Lko8\""
+ },
+ "https://www.dallasnews.com/news-sitemap.xml": {
+  "etag": "\"12p8t0zg24kbh-gzip\""
+ },
+ "https://www.dan.co.me/feed": {
+  "etag": "W/\"6b1d4997-1c168\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:15 GMT"
+ },
+ "https://www.danas.rs/feed/": {
+  "etag": "W/\"c7003d2932e85cf34fd2fdaa14bbc073\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:05 GMT"
+ },
+ "https://www.dawn.com/feeds/home/": {
+  "last_modified": "Sat, 12 Dec 2026 13:47:29 GMT"
+ },
+ "https://www.deccanherald.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:44:48 GMT"
+ },
+ "https://www.delfi.lv/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:48:03 GMT"
+ },
+ "https://www.delmagyar.hu/publicapi/hu/rss/delmagyar/articles": {
+  "last_modified": "Sat, 12 Dec 2026 13:33:33 GMT"
+ },
+ "https://www.delo.si/rss": {
+  "last_modified": "Sat, 12 Dec 2026 12:43:32 GMT"
+ },
+ "https://www.derryjournal.com/news/rss": {
+  "etag": "W/\"353c-M2gseQu8l+5xiDVThWQnPL5p4xk-gzip\""
+ },
+ "https://www.deseret.com/rss/latest.rss": {
+  "etag": "W/\"41b2f-trbej150x8Xws4Gj5eHn72ObXAA\"",
+  "last_modified": "Sat, 12 Dec 2026 13:12:41 GMT"
+ },
+ "https://www.destentor.nl/zwolle/rss.xml": {
+  "etag": "W/\"0dfa27811725514df3b56004ac36d034d\""
+ },
+ "https://www.desteptarea.ro/feed/": {
+  "etag": "\"18e4cf299d8ef0e6264bfa15636c3aa3\"",
+  "last_modified": "Sat, 12 Dec 2026 12:25:26 GMT"
+ },
+ "https://www.dhnet.be/rss": {
+  "etag": "W/\"1ed12-B/y3TkKZsJsrPfRi5+p2EXpvT7M\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:12 GMT"
+ },
+ "https://www.diagonales.com/atom.xml": {
+  "etag": "W/\"10a7e-Knu8DRycWdAx5zeq9RWBsgMacpQ\""
+ },
+ "https://www.diarioaveiro.pt/feed/": {
+  "etag": "\"44e2d435bad2f1403e69a6ade444d544-gzip\""
+ },
+ "https://www.diariocoimbra.pt/feed/": {
+  "etag": "\"1981b6b6f228ed1db5cd7584e7961fa0-gzip\""
+ },
+ "https://www.diariodecuyo.com.ar/sitemap-news.xml": {
+  "etag": "\"aa7487c9a51da5d3d62b1e81698babf2\"",
+  "last_modified": "Sat, 12 Dec 2026 12:53:46 GMT"
+ },
+ "https://www.diariodemorelos.com/uploads/feeds/feed_diario-de-morelos_es.xml": {
+  "etag": "\"6b1d4997-2b74e\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:15 GMT"
+ },
+ "https://www.diariodenavarra.es/sitemap-google-news.xml": {
+  "etag": "W/\"4368201008d79eb7edbba29fdde1397a\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:04 GMT"
+ },
+ "https://www.diarioextra.com/feed": {
+  "etag": "W/\"2348afb5bfa4a1837e5cf64245920c33\"",
+  "last_modified": "Sat, 12 Dec 2026 11:00:00 GMT"
+ },
+ "https://www.diarioleiria.pt/feed/": {
+  "etag": "\"cbf14dcff97a13f5931ba7f3b5a1ba7f-gzip\""
+ },
+ "https://www.diarioviseu.pt/feed/": {
+  "etag": "\"5c3d4b7944ec77b683ee5c68d967f292-gzip\""
+ },
+ "https://www.diken.com.tr/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:26 GMT"
+ },
+ "https://www.dimokratia.gr/feed/": {
+  "etag": "W/\"dc0ea56ee321d16d8bd6809b3e09c01b\"",
+  "last_modified": "Sat, 12 Dec 2026 14:01:15 GMT"
+ },
+ "https://www.dinakaran.com/sitemap-news.xml": {
+  "etag": "W/\"b0fe-DoKE148GybV9T3/HjHafqc+CIvo\""
+ },
+ "https://www.dinamani.com/stories.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:08 GMT"
+ },
+ "https://www.dn.pt/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:12:03 GMT"
+ },
+ "https://www.dnaindia.com/rss.xml": {
+  "etag": "\"1797083148\"",
+  "last_modified": "Sat, 12 Dec 2026 13:45:48 +0000"
+ },
+ "https://www.dnevnik.rs/rss.xml": {
+  "etag": "W/\"1797081331\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:31 GMT"
+ },
+ "https://www.dnevnik.si/rss.xml": {
+  "etag": "\"6b1d489b-2df89\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:03 GMT"
+ },
+ "https://www.dnn.de/arc/outboundfeeds/rss/category/lokales/dresden/?outputType=xml": {
+  "etag": "W/\"7ae5-wtXjx0DXwC8kQ8D1yYaWxo/HwhM\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:56 GMT"
+ },
+ "https://www.dnoticias.pt/rss/madeira.xml": {
+  "etag": "W/\"6ad7b7d7-5f55\"",
+  "last_modified": "Tue, 20 Oct 2026 18:49:59 GMT"
+ },
+ "https://www.documentonews.gr/feed/": {
+  "etag": "W/\"57583224fc69ce827505af28e98408e3\"",
+  "last_modified": "Sat, 12 Dec 2026 14:01:36 GMT"
+ },
+ "https://www.donegallive.ie/rss": {
+  "etag": "W/\"8fd5-ks3xljG5IGm6cyCmEoV/Pa7mnAM-gzip\""
+ },
+ "https://www.dp.ru/news.rss": {
+  "etag": "W/\"22ad78e53a8add1:0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:45 GMT"
+ },
+ "https://www.dundalkdemocrat.ie/rss": {
+  "etag": "W/\"6d4e-aKU5+w9kMxY8Kjw5dmyQhp/Ch1w-gzip\""
+ },
+ "https://www.dunya.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:47 GMT"
+ },
+ "https://www.dv.is/rss": {
+  "etag": "\"9964520-1797081461;gz\""
+ },
+ "https://www.easternmirrornagaland.com/news-sitemap.xml": {
+  "etag": "\"b4c2ab08944c6285fdd5cee15cfc9998\"",
+  "last_modified": "Sat, 12 Dec 2026 13:05:02 GMT"
+ },
+ "https://www.ed.nl/eindhoven/rss.xml": {
+  "etag": "W/\"01b10b737aa602c54f8da14e4c9f91eab\""
+ },
+ "https://www.edinburghnews.scotsman.com/news/rss": {
+  "etag": "W/\"3d8b-Up7iKPv4WmoBnTsU/8gimCOio70-gzip\""
+ },
+ "https://www.edp24.co.uk/news/rss/": {
+  "etag": "\"c16d6f2046115248e9fa1e638028b9f7\"",
+  "last_modified": "Sat, 12 Dec 2026 13:54:05 GMT"
+ },
+ "https://www.eenadu.net/sitemap-news.xml": {
+  "etag": "\"1a53a8-6626f9b59da17-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:47 GMT"
+ },
+ "https://www.efsyn.gr/rss": {
+  "etag": "W/\"9a909ccb695f58e3cc140a1c3ad8c032\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:40 GMT"
+ },
+ "https://www.egyptindependent.com/feed/": {
+  "etag": "W/\"4a560743db3c23d418694bac311c6675\"",
+  "last_modified": "Sat, 12 Dec 2026 12:05:01 GMT"
+ },
+ "https://www.ekuriren.se/rss": {
+  "etag": "W/\"436e-ibW85n0ZCMc3qmxKWuqTEb7GNxY\""
+ },
+ "https://www.elancasti.com.ar/rss/pages/home.xml": {
+  "etag": "W/\"077779a4d265047bc1a0d672903ff10f\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:12 GMT"
+ },
+ "https://www.elcomercio.com/feed": {
+  "etag": "W/\"fb81e9c54055ec201afd8022bfd07e0c\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:56 GMT"
+ },
+ "https://www.eldia.com/feed": {
+  "etag": "W/\"46a4-V4hSIfmlZwOY8bV0364XRQUXtEs\""
+ },
+ "https://www.eldiario.net/portal/feed/": {
+  "etag": "W/\"7ee79542c6ed2c92df71f2dc47636b2f\"",
+  "last_modified": "Sat, 12 Dec 2026 12:18:35 GMT"
+ },
+ "https://www.eldiariodechihuahua.mx/rss/feed.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:03:02 GMT"
+ },
+ "https://www.eldjoumhouria.dz/feed/": {
+  "last_modified": "Thu, 22 Oct 2026 20:04:00 GMT"
+ },
+ "https://www.eleftheria.gr/rss": {
+  "etag": "W/\"9af5b32f65f5a536a1dd8b5ab88b4498\"",
+  "last_modified": "Sat, 12 Dec 2026 14:00:20 GMT"
+ },
+ "https://www.eleftherostypos.gr/rss": {
+  "etag": "W/\"895114676410b801ff5dd5af8a1e6062\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:59 GMT"
+ },
+ "https://www.elheraldo.co/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"6ebb3-vrCCpm8XgdK03CnZ/oXzhwR76Xw\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:55 GMT"
+ },
+ "https://www.elimparcial.com/rss/feed.xml": {
+  "etag": "W/\"8bbef-o+QNImHA+9UVivSKyg0TCCsLzj4\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:04 GMT"
+ },
+ "https://www.elimpulso.com/feed/": {
+  "etag": "W/\"82f22c0d0762694360256805022b7a63\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:00 GMT"
+ },
+ "https://www.ellitoral.com/sitemaps/sitemap_google_news.xml": {
+  "etag": "W/\"37f86-H0yRFFvFsYzbKRjtLhPbjiXyXo8\""
+ },
+ "https://www.elmostrador.cl/sitemap_news.xml": {
+  "etag": "W/\"6b1d48de-127f9\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:10 GMT"
+ },
+ "https://www.elnacional.cat/uploads/feeds/feed_ca.xml": {
+  "etag": "\"d0fef-6626fa39e2b00-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:06 GMT"
+ },
+ "https://www.elnacional.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:39:24 GMT"
+ },
+ "https://www.elnorte.com/rss/portada.xml": {
+  "etag": "W/\"c86991853a8add1:0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:04 GMT"
+ },
+ "https://www.elnuevodia.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"98f9-t3Ox3vxVIlLlEvX+09ReegJ9Z2I\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:27 GMT"
+ },
+ "https://www.elnuevosiglo.com.co/rss.xml": {
+  "etag": "\"1797078900\"",
+  "last_modified": "Sat, 12 Dec 2026 12:35:00 GMT"
+ },
+ "https://www.elobservador.com.uy/sitemap-news.xml": {
+  "etag": "W/\"e2f98dba7836bb8e555fe41101eecc14\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:05 GMT"
+ },
+ "https://www.elpais.com.co/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"9724c-sTaKkeZ1SC4lzcTBlBpcMLLKdSU\"",
+  "last_modified": "Sat, 12 Dec 2026 13:12:09 GMT"
+ },
+ "https://www.elpatagonico.com/sitemap-news.xml": {
+  "etag": "\"544c9a3e955b42049db81675efdde56c\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:09 GMT"
+ },
+ "https://www.elporvenir.mx/feedgooglenews/local": {
+  "last_modified": "Sat, 12 Dec 2026 12:47:23 GMT"
+ },
+ "https://www.elprogreso.es/rss/": {
+  "last_modified": "Sat, 12 Dec 2026 10:44:26 GMT"
+ },
+ "https://www.elpuntavui.cat/barcelona.feed?type=rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:09 GMT"
+ },
+ "https://www.elsiglodedurango.com.mx/sitemapNews.xml": {
+  "etag": "W/\"6b1d48d6-7f412\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:02 GMT"
+ },
+ "https://www.elsiglodetorreon.com.mx/index.xml": {
+  "etag": "W/\"6b1d4641-7411\"",
+  "last_modified": "Sat, 12 Dec 2026 13:04:01 GMT"
+ },
+ "https://www.eluniversal.com.co/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"89d5d-Vie38mrxreYT5PHWFxsOD/6GRJw\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:05 GMT"
+ },
+ "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"9e30c-FYQE6uZWFSF9K7kGxfGYbMx2MiA\"",
+  "last_modified": "Sat, 12 Dec 2026 13:46:48 GMT"
+ },
+ "https://www.eluniversalhidalgo.com.mx/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"2e3c1-grID4KtUkDshcO025MEclnW2vIY\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:35 GMT"
+ },
+ "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"259c3-wsJQ1CdLsNz/5L9FJR7fa9j0eTA\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:11 GMT"
+ },
+ "https://www.elwatannews.com/news-sitemap.xml": {
+  "last_modified": "Sat, 12 Dec 2026 12:55:24 GMT"
+ },
+ "https://www.em.com.br/feed": {
+  "etag": "W/\"6e0da357a045ec2fe0cb7b920ba8820b\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:55 GMT"
+ },
+ "https://www.epicentrochile.com/rss": {
+  "etag": "\"d4b6383e0e7cf48288475c706c6c617d\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:02 GMT"
+ },
+ "https://www.epokaere.com/feed/": {
+  "etag": "W/\"9385b9f132732015a4cf71bc9592762f\"",
+  "last_modified": "Sat, 12 Dec 2026 14:01:29 GMT"
+ },
+ "https://www.esaimaa.fi/feed/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:53:46 GMT"
+ },
+ "https://www.esakal.com/news_sitemap.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:23 GMT"
+ },
+ "https://www.ess.fi/feed/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:54:14 GMT"
+ },
+ "https://www.estadao.com.br/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"af0bf-TYjb0bfYH42EwVt/4OlS4yZFcls\"",
+  "last_modified": "Sat, 12 Dec 2026 13:47:23 GMT"
+ },
+ "https://www.estianews.gr/rss": {
+  "etag": "W/\"e8826bea6726a776d75ae3b4e7dd2a57\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:44 GMT"
+ },
+ "https://www.eswatiniobserver.com/feed/": {
+  "etag": "\"76e70b47e40f89199292dbfc484e9c60\"",
+  "last_modified": "Sat, 12 Dec 2026 11:11:25 GMT"
+ },
+ "https://www.ethiopia-insight.com/feed/": {
+  "etag": "\"dc7e031c87b05ffafc61cee395d3518f-gzip\""
+ },
+ "https://www.ethnos.gr/rss-news?positionid=1": {
+  "last_modified": "Thu, 10 Dec 2026 19:33:47 GMT"
+ },
+ "https://www.evrensel.net/sitemap-news.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:46 GMT"
+ },
+ "https://www.examiner.media/rss/": {
+  "etag": "W/\"189ef-klLfXAGDLJIIP5WGWwgSfi0KAOg\""
+ },
+ "https://www.excelsior.com.mx/sitemap-google-news.xml": {
+  "etag": "W/\"127eb6a971ba7302fe10b64623ccee89\"",
+  "last_modified": "Sat, 12 Dec 2026 12:30:08 GMT"
+ },
+ "https://www.expressandstar.com/rss": {
+  "etag": "W/\"1b9fa-8FMp/08P0lB9gu1pEA4H9bTQ+qM-gzip\""
+ },
+ "https://www.expressnews.com/sitemap_news.xml": {
+  "etag": "\"171-6623cb806627e-gzip\"",
+  "last_modified": "Thu, 10 Dec 2026 00:33:05 GMT"
+ },
+ "https://www.fakt.pl/rss-articles.xml": {
+  "etag": "\"17494-78ca39bb7c2a11b8\""
+ },
+ "https://www.folhape.com.br/sitemap/news/": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:03 GMT"
+ },
+ "https://www.fr.de/news.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:45:52 GMT"
+ },
+ "https://www.fraenkischertag.de/sitemap_news.sitemap.xml": {
+  "last_modified": "Sat, 12 Dec 2026 14:01:00 GMT"
+ },
+ "https://www.fraternitebj.info/feed/": {
+  "etag": "\"d5153cc4797626a8ffc447198856a3e3-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 22:56:58 GMT"
+ },
+ "https://www.freemalaysiatoday.com/feeds/rss/headlines": {
+  "etag": "\"67zj4ixds24uz9\""
+ },
+ "https://www.freepressjournal.in/stories.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:09:11 GMT"
+ },
+ "https://www.ft.com/rss/home/international": {
+  "etag": "W/\"2098-Rx6mXVQHujC+9fTdI0pJpKsva6M\""
+ },
+ "https://www.ft.lk/rss/top-story/26": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:36 GMT"
+ },
+ "https://www.ftm.nl/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 12:17:43 GMT"
+ },
+ "https://www.g4media.ro/feed": {
+  "etag": "W/\"b586edde4c0f550fb4ea642621473c4a\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:40 GMT"
+ },
+ "https://www.gandul.ro/feed": {
+  "etag": "W/\"83fd712bbe342e52a291daea490fa5ed\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:51 GMT"
+ },
+ "https://www.gazetadopovo.com.br/feed/rss/ultimas-noticias.xml": {
+  "etag": "\"4018a0cb8f09758d611ac1f4957d2f1c\"",
+  "last_modified": "Sat, 12 Dec 2026 12:37:36 GMT"
+ },
+ "https://www.gd.se/feeds/feed.xml": {
+  "etag": "W/\"be9b-TFrPC20IhkzHtjnAjkx6JL7BbEE\""
+ },
+ "https://www.gds.ro/feed/": {
+  "etag": "\"b0705cc35a9c5ce46485ff0f8ce430b5\"",
+  "last_modified": "Sat, 12 Dec 2026 08:51:48 GMT"
+ },
+ "https://www.gelderlander.nl/nijmegen/rss.xml": {
+  "etag": "W/\"02edce95ffffb639bd1572dbdadb3c0c9\""
+ },
+ "https://www.glas-slavonije.hr/rss.xml": {
+  "etag": "W/\"6b1d4800-e8da\"",
+  "last_modified": "Sat, 12 Dec 2026 13:11:28 GMT"
+ },
+ "https://www.glasgowtimes.co.uk/news/rss/": {
+  "etag": "\"f82f33f8c3329ce8fbfcad1344ab105c\"",
+  "last_modified": "Sat, 12 Dec 2026 14:01:51 GMT"
+ },
+ "https://www.glsa.ro/rss": {
+  "etag": "\"9caa40a93bcfcba51a423e6ac663915d\"",
+  "last_modified": "Sat, 12 Dec 2026 13:45:46 GMT"
+ },
+ "https://www.gnlm.com.mm/feed/": {
+  "etag": "W/\"dcfaf67e82f7a9c9cd75714ca280ea7b\"",
+  "last_modified": "Fri, 11 Dec 2026 22:56:42 GMT"
+ },
+ "https://www.gorenjskiglas.si/rss.xml": {
+  "etag": "\"6b1d49f6-e82f\"",
+  "last_modified": "Sat, 12 Dec 2026 13:19:50 GMT"
+ },
+ "https://www.graiul.ro/feed/": {
+  "etag": "\"2c6d44babc927090dd612efc7492b409\"",
+  "last_modified": "Wed, 09 Dec 2026 19:38:20 GMT"
+ },
+ "https://www.graphic.com.gh/component/osmap/?view=xml&id=1&news=1&format=xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:44:19 GMT"
+ },
+ "https://www.greaterkashmir.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 12:58:15 GMT"
+ },
+ "https://www.gulf-times.com/rssFeed/9": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:51 GMT"
+ },
+ "https://www.gundemkibris.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 14:02:23 GMT"
+ },
+ "https://www.guyaweb.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 09:35:47 GMT"
+ },
+ "https://www.haberturk.com/rss": {
+  "etag": "W/\"KXHOOMECLDWWMWOTR\""
+ },
+ "https://www.hameensanomat.fi/feed/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:53:46 GMT"
+ },
+ "https://www.hankyung.com/feed/all-news": {
+  "last_modified": "Sat, 12 Dec 2026 12:46:25 GMT"
+ },
+ "https://www.haon.hu/publicapi/hu/rss/haon/articles": {
+  "last_modified": "Sat, 12 Dec 2026 13:51:15 GMT"
+ },
+ "https://www.havadiskibris.com/feed/": {
+  "etag": "W/\"96f9e74e96518d95f65322544afa842a\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:17 GMT"
+ },
+ "https://www.hawaiitribune-herald.com/rss": {
+  "etag": "W/\"a4a55f4b60e73b5933132358dd3c2dc6\"",
+  "last_modified": "Sat, 12 Dec 2026 10:09:12 GMT"
+ },
+ "https://www.haz.de/arc/outboundfeeds/rss/category/lokales/hannover/?outputType=xml": {
+  "etag": "W/\"e8b1-OMcRskVYgxCr2VM680tUmzmT7Co\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:08 GMT"
+ },
+ "https://www.hbl.fi/feeds/feed.xml": {
+  "etag": "W/\"f4a0-HoU7WtB4F2Bz2tfy7fyWsiv7GzM\""
+ },
+ "https://www.hd.se/feeds/feed.xml": {
+  "etag": "W/\"fda9-es9Z9BgHFOTAdqL4V+maZC1H70g\""
+ },
+ "https://www.heraldnet.com/rss": {
+  "etag": "W/\"1cdf39253df8cbd8f72b10e4355bbb06\"",
+  "last_modified": "Sat, 12 Dec 2026 09:31:37 GMT"
+ },
+ "https://www.heraldscotland.com/news/homenews/rss/": {
+  "etag": "\"2c215c452fd7be4e8e28f39f623a854b\"",
+  "last_modified": "Sat, 12 Dec 2026 10:57:33 GMT"
+ },
+ "https://www.hespress.com/rss": {
+  "etag": "\"2a95ce3506e2d883b155a86d1d6c615c\"",
+  "last_modified": "Sat, 12 Dec 2026 13:03:57 GMT"
+ },
+ "https://www.heute.at/storage/sitemaps/sitemap_news.xml": {
+  "etag": "\"2c236-6626f98be47fa-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:03 GMT"
+ },
+ "https://www.hln.be/rss.xml": {
+  "etag": "W/\"0a9bd7d84144edbbecd1a201d4dbdf70f\""
+ },
+ "https://www.hokkaido-np.co.jp/output/7/free/index.ad.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:11:22 GMT"
+ },
+ "https://www.hronikatm.com/feed/": {
+  "etag": "\"738ea3dd806c92edae99dc6d601cbefa\"",
+  "last_modified": "Fri, 11 Dec 2026 11:29:43 GMT"
+ },
+ "https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-google-news.xml": {
+  "etag": "\"4ab2663aadd1018cd10796c4ebce27cc\"",
+  "last_modified": "Sat, 12 Dec 2026 13:30:26 GMT"
+ },
+ "https://www.humanite.fr/rss": {
+  "etag": "W/\"9cc676926d55edb838593cf85e0ea404\""
+ },
+ "https://www.hurriyetdailynews.com/sitemaps/newssitemap.xml": {
+  "etag": "W/\"94e472bb4be5d45bb0bd9076a62c6cc6\"",
+  "last_modified": "Sat, 12 Dec 2026 10:53:32 GMT"
+ },
+ "https://www.ibtimes.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 12:54:14 GMT"
+ },
+ "https://www.idl-reporteros.pe/feed/": {
+  "etag": "\"064c7d118d2addaae4d6b31b8ec0a826\"",
+  "last_modified": "Thu, 10 Dec 2026 23:35:52 GMT"
+ },
+ "https://www.iefimerida.gr/rss.xml": {
+  "etag": "\"1797081422\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:02 GMT"
+ },
+ "https://www.ilfattoquotidiano.it/feed/": {
+  "etag": "W/\"f18ebb2d340ea9972ca66e31f723387f\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:55 GMT"
+ },
+ "https://www.ilgiornale.it/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"78525-mgCTiSTUqHNrxw2TPBDJoBslbds\"",
+  "last_modified": "Sat, 12 Dec 2026 13:46:54 GMT"
+ },
+ "https://www.ilgiorno.it/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:36 GMT"
+ },
+ "https://www.ilkkapohjalainen.fi/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:37:10 GMT"
+ },
+ "https://www.ilpost.it/feed": {
+  "etag": "\"d9bb34a93c93569d7a793d39b1007880\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:25 GMT"
+ },
+ "https://www.ilrestodelcarlino.it/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:28 GMT"
+ },
+ "https://www.ilsole24ore.com/rss/italia.xml": {
+  "etag": "W/\"6b1d426e-3293\"",
+  "last_modified": "Sat, 12 Dec 2026 12:47:42 GMT"
+ },
+ "https://www.iltempo.it/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"7082d-x0SObaG8Dn0J7QUewr55UhPlCNU\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:30 GMT"
+ },
+ "https://www.in.gr/rss": {
+  "last_modified": "Sat, 12 Dec 2026 14:00:29 GMT"
+ },
+ "https://www.independent.co.ug/feed/": {
+  "etag": "W/\"1a43d3cc7190feeb5e298c3fb72b2e9d\"",
+  "last_modified": "Sat, 12 Dec 2026 09:06:35 GMT"
+ },
+ "https://www.independent.co.uk/rss": {
+  "etag": "W/\"1b8a5-mrLWhMz6riOkumfE5XECD9EmeA0-gzip\""
+ },
+ "https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/": {
+  "etag": "W/\"c2d67-oFsTnyoNbfGyEko6Nqv1GjceFW0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:45:46 GMT"
+ },
+ "https://www.informador.mx/sitemaps/googlenews.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:30 GMT"
+ },
+ "https://www.information.dk/feed": {
+  "etag": "\"1797081089\"",
+  "last_modified": "Sat, 12 Dec 2026 13:11:29 GMT"
+ },
+ "https://www.inquirer.com/sitemaps/48hour-news-sitemap-partner.xml": {
+  "etag": "\"bea93becdec0d939041cf2276dbffc34\"",
+  "last_modified": "Sat, 12 Dec 2026 13:48:07 GMT"
+ },
+ "https://www.inverness-courier.co.uk/_api/rss/inverness-news-feed.xml": {
+  "last_modified": "Sat, 12 Dec 2026 07:00:00 GMT"
+ },
+ "https://www.invernessoran.ca/rss": {
+  "etag": "\"6ab9325e004ba2a72a960ccd03c1c722\""
+ },
+ "https://www.iomtoday.co.im/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:47 GMT"
+ },
+ "https://www.irishnews.com/arc/outboundfeeds/rss/": {
+  "etag": "W/\"a2595-+J+hvyN8mCvO7A+Ls0TA0OVDSi8\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:31 GMT"
+ },
+ "https://www.irishtimes.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"9c17f-PjFhHfIqC9EokqRJLkW9qOgDnf0\"",
+  "last_modified": "Sat, 12 Dec 2026 04:24:58 GMT"
+ },
+ "https://www.irrawaddy.com/rss": {
+  "etag": "W/\"6fe5125ae3dd6550985239c9edba907e\"",
+  "last_modified": "Fri, 11 Dec 2026 11:53:23 GMT"
+ },
+ "https://www.israelhayom.co.il/rss.xml": {
+  "etag": "W/\"6b1d4c72-16efd\"",
+  "last_modified": "Sat, 12 Dec 2026 13:30:26 GMT"
+ },
+ "https://www.iwacu-burundi.org/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 10:36:55 GMT"
+ },
+ "https://www.jamaicaobserver.com/feed": {
+  "etag": "W/\"b175165c608eb68ccac19ff17032a293-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 05:32:00 GMT"
+ },
+ "https://www.jewishtimes.com/feed/": {
+  "etag": "\"757a7bb9ff8eed258f1ea4b4018553f4\"",
+  "last_modified": "Fri, 11 Dec 2026 21:07:53 GMT"
+ },
+ "https://www.jornada.com.mx/rss/edicion.xml?v=1": {
+  "etag": "W/\"6b1d1f11-e914\"",
+  "last_modified": "Sat, 12 Dec 2026 10:16:49 GMT"
+ },
+ "https://www.jornaldocomercio.com/_conteudo/home/rss.xml": {
+  "etag": "\"612381d2a983f4a3261ef0d227fdca9f\"",
+  "last_modified": "Sat, 12 Dec 2026 12:49:03 GMT"
+ },
+ "https://www.jp.se/feeds/feed.xml": {
+  "etag": "W/\"e330-l67UPcycfudR7Kf0oMY0Ytn9Dy8\""
+ },
+ "https://www.juneauempire.com/rss": {
+  "etag": "W/\"a9899aa5255b99ab2aa88daf87d5eef1\"",
+  "last_modified": "Fri, 11 Dec 2026 22:33:17 GMT"
+ },
+ "https://www.jungewelt.de/feeds/newsticker.rss": {
+  "etag": "\"83d8-66270047efd2e-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:45:11 GMT"
+ },
+ "https://www.justhorseracing.com.au/category/news/australian-racing/feed": {
+  "etag": "W/\"25365543b86ceeaac64db4f41deccc84\"",
+  "last_modified": "Sat, 12 Dec 2026 09:55:15 GMT"
+ },
+ "https://www.juznevesti.com/feed/": {
+  "etag": "W/\"3a8fc0e7ebeec6306ca241ab9483ce19\"",
+  "last_modified": "Sat, 12 Dec 2026 12:17:37 GMT"
+ },
+ "https://www.kaleva.fi/feedit/rss/managed-listing/rss-uusimmat/": {
+  "last_modified": "Sat, 12 Dec 2026 13:11:00 GMT"
+ },
+ "https://www.kanaloco.jp/rss.xml": {
+  "etag": "W/\"1797017727\"",
+  "last_modified": "Fri, 11 Dec 2026 19:35:27 GMT"
+ },
+ "https://www.kannadaprabha.com/news_sitemap.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:22 GMT"
+ },
+ "https://www.karjalainen.fi/feed/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:24:52 GMT"
+ },
+ "https://www.kathimerini.gr/infeeds/rss/nx-rss-feed.xml": {
+  "etag": "W/\"6b1d4ce0-252f9\"",
+  "last_modified": "Sat, 12 Dec 2026 13:32:16 GMT"
+ },
+ "https://www.kccallnews.net/rss": {
+  "etag": "\"5cd43085189d09987c5a8bcf4d6d3f8b\"",
+  "last_modified": "Fri, 27 Nov 2026 13:04:30 GMT"
+ },
+ "https://www.kentonline.co.uk/_api/rss/kent_online_news_feed.xml": {
+  "last_modified": "Sat, 12 Dec 2026 14:00:00 GMT"
+ },
+ "https://www.khaleejtimes.com/api/v1/collections/top-section.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:09:02 GMT"
+ },
+ "https://www.khan.co.kr/rss/rssdata/total_news.xml": {
+  "etag": "\"ce88-6626fa35df680-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:02 GMT"
+ },
+ "https://www.khaosod.co.th/rss": {
+  "etag": "W/\"8767e76aeb8035a0ae114938846fbadc\"",
+  "last_modified": "Sat, 12 Dec 2026 13:07:10 GMT"
+ },
+ "https://www.kilkennypeople.ie/rss": {
+  "etag": "W/\"5805-/1Po6ByLKhgE5Xf5Pn4H2pzZt1o-gzip\""
+ },
+ "https://www.kisalfold.hu/publicapi/hu/rss/kisalfold/articles": {
+  "last_modified": "Sat, 12 Dec 2026 13:51:19 GMT"
+ },
+ "https://www.kn-online.de/arc/outboundfeeds/rss/category/lokales/kiel/?outputType=xml": {
+  "etag": "W/\"c6b7-W2/plDObb2cCpzi83zNrHe6oums\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:08 GMT"
+ },
+ "https://www.kommersant.ru/RSS/main.xml": {
+  "etag": "\"a9c0dcdf3d8add1:0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:37:04 GMT"
+ },
+ "https://www.kosmo.com.my/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 09:51:07 GMT"
+ },
+ "https://www.krik.rs/feed/": {
+  "etag": "\"c5dff1f0f94bdbd2d250299435d880ba\"",
+  "last_modified": "Fri, 11 Dec 2026 12:50:46 GMT"
+ },
+ "https://www.kristianstadsbladet.se/feeds/feed.xml": {
+  "etag": "W/\"15865-gQnP3F2nOXRibDgbUkd+Svc9n4k\""
+ },
+ "https://www.ksml.fi/feed/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:02:15 GMT"
+ },
+ "https://www.ktpress.rw/feed/": {
+  "etag": "W/\"02b8dc36d6b7108a56c7af586e72bb37\"",
+  "last_modified": "Fri, 11 Dec 2026 16:19:14 GMT"
+ },
+ "https://www.kurier.de/index.rss": {
+  "last_modified": "Tue, 01 Dec 2026 20:29:23 GMT"
+ },
+ "https://www.kyivpost.com/feed": {
+  "etag": "W/\"6b1d4faf-5ede\""
+ },
+ "https://www.kymensanomat.fi/feed/rss": {
+  "last_modified": "Sat, 12 Dec 2026 11:02:19 GMT"
+ },
+ "https://www.la-croix.com/rss": {
+  "etag": "\"41c90f97eb9af00a9ab28255396bcab3\"",
+  "last_modified": "Sat, 12 Dec 2026 13:46:36 GMT"
+ },
+ "https://www.lacuarta.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"982d2-et8s7ocVkdiwHqR89uYrPyZJSbU\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:58 GMT"
+ },
+ "https://www.lajornadadeoriente.com.mx/feed/": {
+  "etag": "\"6f746fb68ef1482ecb66c8f03c258ae8-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 03:46:20 GMT"
+ },
+ "https://www.lalibre.be/rss": {
+  "etag": "W/\"1ffca-FiYMqsgvoJ2eHi7W9dFRqB7l3Js\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:26 GMT"
+ },
+ "https://www.lanacion.com.co/feed/": {
+  "etag": "\"2fb514ead98e433e60ed8bc5dffee80f\"",
+  "last_modified": "Sat, 12 Dec 2026 12:08:05 GMT"
+ },
+ "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"73866-7r09ceb6xK3U8ZLZgDk31HokehA\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:38 GMT"
+ },
+ "https://www.lanation.dj/feed/": {
+  "etag": "\"db61fd78e63ddd5a99d0e7472774bf91-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 03:15:22 GMT"
+ },
+ "https://www.lanazione.it/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:29 GMT"
+ },
+ "https://www.lancashiretelegraph.co.uk/news/rss/": {
+  "etag": "\"f7030823df7236462df6231478b6e57c\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:22 GMT"
+ },
+ "https://www.lankadeepa.lk/rss/latest_news/1": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:59 GMT"
+ },
+ "https://www.lapinkansa.fi/feedit/rss/newest-free/": {
+  "last_modified": "Tue, 08 Dec 2026 09:56:24 GMT"
+ },
+ "https://www.laprensani.com/sitemaps/news-sitemap.xml": {
+  "etag": "\"6b1d4680-1375\"",
+  "last_modified": "Sat, 12 Dec 2026 13:05:04 GMT"
+ },
+ "https://www.lapresse.tn/feed/": {
+  "etag": "W/\"098a39657e95cf8af2a96eedf2c7b145\"",
+  "last_modified": "Sat, 12 Dec 2026 13:04:58 GMT"
+ },
+ "https://www.lastampa.it/rss/copertina.xml": {
+  "last_modified": "Fri, 01 Jan 2027 22:00:00 GMT"
+ },
+ "https://www.latercera.com/rss": {
+  "etag": "W/\"95f4b-dlG65+0N7xi0yedQUM8lAggXZxc\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:15 GMT"
+ },
+ "https://www.lavanguardia.com/rss/home.xml": {
+  "etag": "W/\"dc0437726379b6d0826e9553ef178030\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:33 GMT"
+ },
+ "https://www.lavenir.net/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"19a43-esycJ7IBlLTTeb9rhhn3Y9ytGAM\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:03 GMT"
+ },
+ "https://www.laverita.info/feed": {
+  "etag": "W/\"f9b98fe0d5b7a6a6650678a101a7ceed\"",
+  "last_modified": "Sat, 12 Dec 2026 12:53:05 GMT"
+ },
+ "https://www.leclaireurprogres.ca/feed": {
+  "etag": "W/\"38ac4740c85b2c2ff9d4ab571f08a48e\"",
+  "last_modified": "Sat, 12 Dec 2026 12:00:37 GMT"
+ },
+ "https://www.leconomistemaghrebin.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 10:34:03 GMT"
+ },
+ "https://www.ledroit.com/arc/outboundfeeds/sitemap-news?outputType=xml": {
+  "etag": "W/\"19e10-6SrtZ5HaD9uV6GSCW6WAUtcRYug\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:15 GMT"
+ },
+ "https://www.lefigaro.fr/rss/figaro_une.xml": {
+  "etag": "W/\"50d0b0920ab65859fdd6d016f1b95470\""
+ },
+ "https://www.leinsterexpress.ie/rss": {
+  "etag": "W/\"4ea6-euFnfwP3OH6PnPPPTQj3eoOafYk-gzip\""
+ },
+ "https://www.lenouvelliste.ch/news-sitemap.xml": {
+  "etag": "W/\"5203371ff7e07d340d7af13a6968b321-gzip\""
+ },
+ "https://www.lep.co.uk/news/rss": {
+  "etag": "W/\"57c6-bsDvOvpFFmfw1pHzu9PwI9+Yrhk-gzip\""
+ },
+ "https://www.lepaystchad.com/feed/": {
+  "etag": "\"7ab86ef5396de2ebf74c44c80f0052b8\"",
+  "last_modified": "Sat, 12 Dec 2026 08:25:49 GMT"
+ },
+ "https://www.lesahel.org/feed/": {
+  "etag": "\"388f3413ebb134a2475b67d4a936c2dd-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 09:38:06 GMT"
+ },
+ "https://www.letelegramme.fr/rss.xml": {
+  "last_modified": "Wed, 14 Oct 2026 16:03:17 GMT"
+ },
+ "https://www.letemps.ch/feed": {
+  "etag": "W/\"859c1446ad88099e38f96b76bc65270c\""
+ },
+ "https://www.lexpress.mg/feeds/posts/default": {
+  "etag": "W/\"4b287e759fbd1cf6831ab9d0a3a5e2aaefaff806df51e218a61fdca15c772314\"",
+  "last_modified": "Sat, 12 Dec 2026 10:22:04 GMT"
+ },
+ "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml": {
+  "etag": "W/\"af53-6omeZcVfWJ+BE+9bUfV4xEGZpag\"",
+  "last_modified": "Sat, 12 Dec 2026 13:45:34 GMT"
+ },
+ "https://www.liberta.it/google-news-sitemap.xml": {
+  "etag": "W/\"d9d494d4166017fa68b83bb5eafe00ab\"",
+  "last_modified": "Sat, 12 Dec 2026 12:22:10 GMT"
+ },
+ "https://www.limerickleader.ie/rss": {
+  "etag": "W/\"9613-H3j6BiT2u4dDh/MJiq0+CLXnLbg-gzip\""
+ },
+ "https://www.limerickpost.ie/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 12:00:03 GMT"
+ },
+ "https://www.lmcordoba.com.ar/feed/": {
+  "etag": "W/\"17e9571c03015554d33b85f34c47a057\"",
+  "last_modified": "Mon, 23 Nov 2026 17:26:35 GMT"
+ },
+ "https://www.ln-online.de/arc/outboundfeeds/rss/category/lokales/luebeck/?outputType=xml": {
+  "etag": "W/\"6a48-R5KEqiafxs/gAFKhHNn8u+wMwKM\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:58 GMT"
+ },
+ "https://www.lnc.nc/rss.xml": {
+  "etag": "\"1797080431-1\"",
+  "last_modified": "Sat, 12 Dec 2026 13:00:31 GMT"
+ },
+ "https://www.longfordleader.ie/rss": {
+  "etag": "W/\"3dc9-bwsKOyrzSfB4cNIERVaEhAE1cuc-gzip\""
+ },
+ "https://www.losandes.com.ar/rss/pages/ultimas-noticias.xml": {
+  "etag": "\"e9f9c57f6a9931763fa318236108f973\"",
+  "last_modified": "Sat, 12 Dec 2026 13:11:05 GMT"
+ },
+ "https://www.lostiempos.com/rss/portada": {
+  "etag": "\"1797081246-1\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:06 GMT"
+ },
+ "https://www.lr-online.de/sitemap-news.xml": {
+  "etag": "W/\"ce95dc47de5c0e685f1223b89b8a6dc4\"",
+  "last_modified": "Sat, 12 Dec 2026 13:44:42 GMT"
+ },
+ "https://www.lrytas.lt/rss": {
+  "etag": "W/\"eP27SFEetdJ2VwTEYlx6zdsaIb8\"",
+  "last_modified": "Tue, 24 Nov 2026 22:30:35 GMT"
+ },
+ "https://www.luzernerzeitung.ch/zentralschweiz.rss": {
+  "etag": "W/\"646e-WfzJdr4TXS4+LlQCeqMaA3tQzRk\""
+ },
+ "https://www.lvz.de/arc/outboundfeeds/rss/category/lokales/leipzig/?outputType=xml": {
+  "etag": "W/\"10a7f-oNOtfYc97JokbIUvTH3JLYTaOy4\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:08 GMT"
+ },
+ "https://www.lz.de/_lz_daten/_export/rss/detmold/index.rss": {
+  "etag": "\"1729-662702d4e16eb\"",
+  "last_modified": "Sat, 12 Dec 2026 13:56:36 GMT"
+ },
+ "https://www.maalaimalar.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 12:50:42 GMT"
+ },
+ "https://www.macleayargus.com.au/rss.xml": {
+  "last_modified": "Thu, 10 Dec 2026 22:48:55 GMT"
+ },
+ "https://www.madamasr.com/rss": {
+  "etag": "W/\"5ae5bd89fc19baed0ce741faab22daf8\"",
+  "last_modified": "Sat, 12 Dec 2026 11:37:10 GMT"
+ },
+ "https://www.madhyamam.com/feeds.xml": {
+  "etag": "\"531471-1796712350348\"",
+  "last_modified": "Tue, 08 Dec 2026 06:45:50 GMT"
+ },
+ "https://www.main-echo.de/storage/rss/rss/stadt_kreis_aschaffenburg.xml": {
+  "last_modified": "Sat, 12 Dec 2026 14:00:10 GMT"
+ },
+ "https://www.malaysiakini.com/rss/en/news.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:08:59 GMT"
+ },
+ "https://www.masrawy.com/rss/feed/25/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1": {
+  "last_modified": "Sat, 12 Dec 2026 13:10:41 GMT"
+ },
+ "https://www.masslive.com/arc/outboundfeeds/google-news-feed/": {
+  "etag": "W/\"d46a5-IMkVkbrH18nN4fox7It3zopHciI\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:57 GMT"
+ },
+ "https://www.matichon.co.th/feed": {
+  "etag": "W/\"6c01c6f2cd91e19c6a116708e8ba135e\"",
+  "last_modified": "Sat, 12 Dec 2026 13:03:52 GMT"
+ },
+ "https://www.matsusentinel.com/rss/": {
+  "etag": "W/\"c9bc4-A0qUvBQKfMyyYZJiLCY+OA5t42o\""
+ },
+ "https://www.mauinews.com/rss": {
+  "etag": "\"48742429fd3463373c4d1123808a3682-gzip\"",
+  "last_modified": "Thu, 03 Dec 2026 21:56:22 GMT"
+ },
+ "https://www.mayonews.ie/rss": {
+  "etag": "W/\"3dff-8Src6cWLsvRBOQKewl3tyeLWU1w-gzip\""
+ },
+ "https://www.maz-online.de/arc/outboundfeeds/rss/category/lokales/potsdam/?outputType=xml": {
+  "etag": "W/\"5b50-Qef3xofwflMSci3ebQEUNRrardU\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:56 GMT"
+ },
+ "https://www.mbl.is/feeds/fp/": {
+  "etag": "\"7c6851b5f6909215079e144e175d0208-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:42:00 GMT"
+ },
+ "https://www.mediapool.bg/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:13:02 GMT"
+ },
+ "https://www.meydan.tv/az/rss/": {
+  "etag": "W/\"fe3005fac79b1ddb0816f4886edd7ade\"",
+  "last_modified": "Sat, 12 Dec 2026 12:12:59 GMT"
+ },
+ "https://www.midiario.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"3abbb-5C0UqDU1C5yKVj5MDAxq2ann1pY\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:42 GMT"
+ },
+ "https://www.milliyet.com.tr/rss/rssNew/SonDakikaRss.xml": {
+  "etag": "W/\"001bbb3b594257c2fbb7d4fd4b423a85\"",
+  "last_modified": "Sat, 12 Dec 2026 13:46:54 GMT"
+ },
+ "https://www.miningjournal.net/rss": {
+  "etag": "\"e9824301a3433e863ea6303206410d65-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 08:00:56 GMT"
+ },
+ "https://www.minotdailynews.com/rss": {
+  "etag": "\"8ba59c95662e862afcf66a02bf4fd372-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 07:44:23 GMT"
+ },
+ "https://www.mlive.com/arc/outboundfeeds/google-news-feed/": {
+  "etag": "W/\"10dd32-QR5bVJEHiAP3lMzVs5E1Ue7xAOs\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:09 GMT"
+ },
+ "https://www.monitor.co.ug/rss.xml": {
+  "last_modified": "Wed, 02 Dec 2026 11:17:50 GMT"
+ },
+ "https://www.monitorulbt.ro/feed/": {
+  "etag": "\"d30c41fd9517ba6ffd85d490486f79de\"",
+  "last_modified": "Sat, 12 Dec 2026 12:14:37 GMT"
+ },
+ "https://www.monitoruldegalati.ro/feed": {
+  "etag": "\"97602bb0151a8e515ae3ff13c4b97b9f\"",
+  "last_modified": "Sat, 12 Dec 2026 13:40:25 GMT"
+ },
+ "https://www.monitorulexpres.ro/feed/": {
+  "etag": "\"b617cd9b6b20614f7a8f3832e5543aba\"",
+  "last_modified": "Sat, 12 Dec 2026 11:59:18 GMT"
+ },
+ "https://www.monitorulsv.ro/sitemap-news.xml": {
+  "etag": "W/\"6b1d53a8-5998\"",
+  "last_modified": "Sat, 12 Dec 2026 14:01:12 GMT"
+ },
+ "https://www.moreto.net/rss/lastnews.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:51:37 GMT"
+ },
+ "https://www.morungexpress.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:10:01 GMT"
+ },
+ "https://www.moz.de/sitemap-news.xml": {
+  "etag": "W/\"d3df5aa3e4e007350c556aafb2173e16\"",
+  "last_modified": "Sat, 12 Dec 2026 13:44:41 GMT"
+ },
+ "https://www.munster-express.ie/feed/": {
+  "etag": "\"1b3f19d2f091fadda5973ed57bf0fb28\"",
+  "last_modified": "Sat, 12 Dec 2026 09:05:14 GMT"
+ },
+ "https://www.na.se/feeds/feed.xml": {
+  "etag": "W/\"dee3-9V0VQkjc5WlwepwvjB4e6334mD4\""
+ },
+ "https://www.nachrichten.at/storage/rss/rss/nachrichten.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:05:01 GMT"
+ },
+ "https://www.nacion.com/rss": {
+  "etag": "W/\"909c1-JMs0Gz6qW89XalQamoG2Ew7O7eU\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:55 GMT"
+ },
+ "https://www.naiz.eus/eu/rss/publications/gara.rss": {
+  "etag": "W/\"7d33bf3e453a353df28a556fde7ea2ae\""
+ },
+ "https://www.namibian.com.na/feed/": {
+  "etag": "\"e77c6395bfcf0fc16650aace8649c99f-gzip\""
+ },
+ "https://www.nationalheraldindia.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:15:05 GMT"
+ },
+ "https://www.nationalobserver.com/front/rss": {
+  "etag": "\"1797077705-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 12:15:05 GMT"
+ },
+ "https://www.newindianexpress.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:55 GMT"
+ },
+ "https://www.newsday.com/api/rss/recent": {
+  "etag": "W/\"be5a9-spRF2ZDPTiTZqstxsJpMmY4Htk8\""
+ },
+ "https://www.newsletter.co.uk/news/rss": {
+  "etag": "W/\"8660-OlyI6jzAcgGbWuhxQxI302RmfBQ-gzip\""
+ },
+ "https://www.nhregister.com/sitemap_news.xml": {
+  "etag": "\"16f-6622205d7ef1b-gzip\"",
+  "last_modified": "Tue, 08 Dec 2026 16:42:06 GMT"
+ },
+ "https://www.nj.com/arc/outboundfeeds/google-news-feed/": {
+  "etag": "W/\"c6541-QXvoooqSL9EQyZU/pzTn/Qa3IR0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:11:33 GMT"
+ },
+ "https://www.nordkurier.de/sitemaps/nord/google-news-sitemap-index.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:36:42 GMT"
+ },
+ "https://www.northamptonchron.co.uk/news/rss": {
+  "etag": "W/\"25dc-d4xhPE1T0hn4dGGK9zW7n5Zo0mk-gzip\""
+ },
+ "https://www.northerndailyleader.com.au/rss.xml": {
+  "last_modified": "Fri, 11 Dec 2026 19:30:00 GMT"
+ },
+ "https://www.northqueenslandregister.com.au/rss.xml": {
+  "last_modified": "Thu, 10 Dec 2026 19:00:00 GMT"
+ },
+ "https://www.nosdiario.gal/rss/": {
+  "last_modified": "Sat, 12 Dec 2026 13:15:50 GMT"
+ },
+ "https://www.noticiasaominuto.com/rss/ultima-hora": {
+  "etag": "W/\"e7a6284d496db124d543e9b71f7e6c7c\""
+ },
+ "https://www.novilist.hr/feed/": {
+  "etag": "\"39b14fbe3719f445a03e828077884799\""
+ },
+ "https://www.nsd.se/rss": {
+  "etag": "W/\"3f1d-zGzLvdG14on7yN7uYeUXDUaGtz0\""
+ },
+ "https://www.nt.se/rss": {
+  "etag": "W/\"45c0-d91yiZJuR+HR7+n1d0ziKvpGHCs\""
+ },
+ "https://www.nu.nl/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:15:31 GMT"
+ },
+ "https://www.nw.de/_export/site_rss/nw/index.rss": {
+  "etag": "\"1a31-66270258acbd7\"",
+  "last_modified": "Sat, 12 Dec 2026 13:54:25 GMT"
+ },
+ "https://www.nwt.se/feeds/feed.xml": {
+  "etag": "W/\"c308-3CD+uii6cbMYp97H6JobNAxAFsY\""
+ },
+ "https://www.nyasatimes.com/feed/": {
+  "etag": "W/\"430759de0464f59cddf9ded2fee2c8d2\"",
+  "last_modified": "Sat, 12 Dec 2026 11:17:13 GMT"
+ },
+ "https://www.nzherald.co.nz/arc/outboundfeeds/rss/curated/78/?outputType=xml&_website=nzh": {
+  "etag": "W/\"4b0c-rGRvJ5bj5lBcBiK92M+fGonNTSk\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:10 GMT"
+ },
+ "https://www.nzz.ch/startseite.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:45:37 GMT"
+ },
+ "https://www.observatorulph.ro/feed": {
+  "etag": "W/\"eb938ffedeec8a16facbe39a80dcc915\"",
+  "last_modified": "Sat, 12 Dec 2026 13:59:52 GMT"
+ },
+ "https://www.odemocratagb.com/?feed=rss2": {
+  "etag": "\"2b9cace323a52ff9a86facf54ca5573e-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 20:53:42 GMT"
+ },
+ "https://www.offalyexpress.ie/rss": {
+  "etag": "W/\"41c8-0t9ZJYMVLVnLMNR2mRC+xCdvJlU-gzip\""
+ },
+ "https://www.ohtuleht.ee/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:47:57 GMT"
+ },
+ "https://www.okaz.com.sa/sitemaps/news_sitemap.xml": {
+  "etag": "W/\"8b99387633a3fce7b3ab7fb8b81d3dda\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:05 GMT"
+ },
+ "https://www.op-marburg.de/arc/outboundfeeds/rss/category/lokales/marburg-biedenkopf/?outputType=xml": {
+  "etag": "W/\"239b-mEDcbRcGiuXkmREujxA1KfQl/Ts\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:56 GMT"
+ },
+ "https://www.op.se/feeds/feed.xml": {
+  "etag": "W/\"e7f9-TCeEZS+y55sGAVRnvrbZOmcTmrE\""
+ },
+ "https://www.opiniatimisoarei.ro/rss": {
+  "etag": "W/\"0eb26694121edb7d71fca1c88a7208d6\"",
+  "last_modified": "Sat, 12 Dec 2026 12:10:26 GMT"
+ },
+ "https://www.opinion.com.bo/rss/": {
+  "last_modified": "Sat, 12 Dec 2026 13:15:55 GMT"
+ },
+ "https://www.oregonlive.com/arc/outboundfeeds/google-news-feed/": {
+  "etag": "W/\"da423-w/49XJQhoaWDfcmSzkIrkkRffcw\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:50 GMT"
+ },
+ "https://www.origo.hu/publicapi/hu/rss/origo/articles": {
+  "last_modified": "Sat, 12 Dec 2026 14:00:58 GMT"
+ },
+ "https://www.orissapost.com/feed/": {
+  "etag": "\"c9ba2432c4a8ab3557f292817fc21fb6\""
+ },
+ "https://www.oslobodjenje.ba/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:48:03 GMT"
+ },
+ "https://www.osterbottenstidning.fi/feeds/feed.xml": {
+  "etag": "W/\"14506-BHAYjNeFTDIVnE5sWwNiuJKDLIQ\""
+ },
+ "https://www.ostsee-zeitung.de/arc/outboundfeeds/rss/category/lokales/rostock/?outputType=xml": {
+  "etag": "W/\"a9cc-AqhmX+s4BbT4wSNiV+C0shxYPXw\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:34 GMT"
+ },
+ "https://www.outlookindia.com/oisitemap-news.xml": {
+  "etag": "W/\"69072-k6P20zy8s/9iVaApzwYDOSrQe8A\""
+ },
+ "https://www.oxfordmail.co.uk/news/rss/": {
+  "etag": "\"6d514a6d5f756ac561e2dbeffd73542f\"",
+  "last_modified": "Sat, 12 Dec 2026 12:58:54 GMT"
+ },
+ "https://www.ozonpress.net/feed/": {
+  "etag": "W/\"5937daf96720231267371cd157675095\"",
+  "last_modified": "Sat, 12 Dec 2026 13:56:23 GMT"
+ },
+ "https://www.pacificislandtimes.com/blog-feed.xml": {
+  "last_modified": "Sat, 12 Dec 2026 02:00:50 GMT"
+ },
+ "https://www.pagina12.com.ar/arc/outboundfeeds/rss/portada": {
+  "etag": "W/\"19d4-RLZUlkWwkVVTo0M3ThWOybtEmd8\"",
+  "last_modified": "Sat, 12 Dec 2026 13:45:25 GMT"
+ },
+ "https://www.panamaamerica.com.pa/rss/recent/index.xml": {
+  "etag": "\"1ad06-6562fd79b6140-gzip\"",
+  "last_modified": "Thu, 09 Jul 2026 16:09:01 GMT"
+ },
+ "https://www.peninsulaclarion.com/rss": {
+  "etag": "W/\"b21839d6846769e7d51cd60e4fe04618\"",
+  "last_modified": "Sat, 12 Dec 2026 12:30:13 GMT"
+ },
+ "https://www.peninsuladailynews.com/rss": {
+  "etag": "W/\"c805f984ebde5cb6f08eaa12ed5af25d\"",
+  "last_modified": "Sat, 12 Dec 2026 09:31:34 GMT"
+ },
+ "https://www.perfil.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:13:00 GMT"
+ },
+ "https://www.periodicolaperla.com/feed/": {
+  "etag": "\"40949c073f4a8eb18155145a60090e82-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:50:35 GMT"
+ },
+ "https://www.perthnow.com.au/rss": {
+  "etag": "W/\"1dfea-Xl/Ku1sB7MD4V9p1TVInAgqYuro\""
+ },
+ "https://www.philenews.com/rss": {
+  "etag": "\"2d86f5adb4f354d253b150a2bcaa40cb\"",
+  "last_modified": "Sat, 12 Dec 2026 13:47:15 GMT"
+ },
+ "https://www.phnompenhpost.com/feed": {
+  "etag": "W/\"c8fffbc5929e89a9edf33ffd1b032d18\"",
+  "last_modified": "Sat, 12 Dec 2026 05:10:55 GMT"
+ },
+ "https://www.poder360.com.br/feed/": {
+  "etag": "\"b35c6b9501764bfa952fab1ea8027237-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:08:10 GMT"
+ },
+ "https://www.politico.eu/feed/": {
+  "etag": "W/\"7c3c4a6200af7024142230f5b2eff27b\"",
+  "last_modified": "Sat, 12 Dec 2026 13:45:43 GMT"
+ },
+ "https://www.politis.com.cy/feed": {
+  "etag": "W/\"pH2kxF4MKS\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:59 GMT"
+ },
+ "https://www.portsmouth.co.uk/news/rss": {
+  "etag": "W/\"3c6b-G8jRcxzpcjA3yVms+1pqpsdU8mc-gzip\""
+ },
+ "https://www.postcourier.com.pg/feed/": {
+  "etag": "W/\"f62831e64cbba75ff5fda597cb19428c\"",
+  "last_modified": "Sat, 12 Dec 2026 05:04:48 GMT"
+ },
+ "https://www.postnewsgroup.com/feed/": {
+  "etag": "W/\"7429f18c75d3aa900eaf8631450e823a\"",
+  "last_modified": "Wed, 09 Dec 2026 07:36:00 GMT"
+ },
+ "https://www.prajavani.net/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:11:07 GMT"
+ },
+ "https://www.pravda.com.ua/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:47:54 GMT"
+ },
+ "https://www.premiumtimesng.com/feed": {
+  "etag": "W/\"75994fb80debe2f15d341119ba692e22\"",
+  "last_modified": "Sat, 12 Dec 2026 13:01:40 GMT"
+ },
+ "https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"c437a-tamxWMXRDFbdjlZqqRYzytS88Sw\"",
+  "last_modified": "Mon, 16 Nov 2026 14:56:44 GMT"
+ },
+ "https://www.prensalibre.com/feed/": {
+  "etag": "W/\"b10ba33ee20009ebb44f517787504b44\"",
+  "last_modified": "Sat, 12 Dec 2026 13:29:08 GMT"
+ },
+ "https://www.pressherald.com/feed/": {
+  "etag": "W/\"ae997906347e26ace7cd9246aee1a49f\"",
+  "last_modified": "Sat, 12 Dec 2026 09:57:29 GMT"
+ },
+ "https://www.primeraedicion.com.ar/feed/": {
+  "etag": "\"37bb9781fbdf6771c36dfd2cddd3b080\""
+ },
+ "https://www.primerahora.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"15266-SDcIcyLzesNwpHGIqeO1esjeias\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:24 GMT"
+ },
+ "https://www.prothomalo.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:11:15 GMT"
+ },
+ "https://www.ptreyeslight.com/feed/": {
+  "etag": "W/\"5531892d4dcdbe5ad46643b85b8a4f62\"",
+  "last_modified": "Fri, 11 Dec 2026 00:48:54 GMT"
+ },
+ "https://www.punjabkesari.in/newssitemap.xml": {
+  "etag": "W/\"ec2fbd8688dd1:0\"",
+  "last_modified": "Thu, 10 Dec 2026 09:08:43 GMT"
+ },
+ "https://www.puntal.com.ar/rss/pages/home.xml": {
+  "etag": "\"b1fe9171d142467302f6c74d19e3a5e0\"",
+  "last_modified": "Sat, 12 Dec 2026 12:33:27 GMT"
+ },
+ "https://www.pzc.nl/middelburg/rss.xml": {
+  "etag": "W/\"0afb6f80a7c87097452693f5ccd68fcfb\""
+ },
+ "https://www.quotidianodelsud.it/feed": {
+  "etag": "W/\"9f4c1f3f06a069cb4897e578c2de6bea\"",
+  "last_modified": "Sat, 12 Dec 2026 13:03:55 GMT"
+ },
+ "https://www.rakhewaldaily.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:26 GMT"
+ },
+ "https://www.rappler.com/feed/": {
+  "etag": "\"1cfa525aef8e79eca02e017c815c67ec\"",
+  "last_modified": "Sat, 12 Dec 2026 12:25:39 GMT"
+ },
+ "https://www.razon.com.mx/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"a9b56-mzj7ydyfrRYYM4mnSeX9GCEGa7Q\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:03 GMT"
+ },
+ "https://www.rbc.ua/static/rss/all.ukr.rss.xml": {
+  "etag": "W/\"6b1d4fe3-757fde\"",
+  "last_modified": "Sat, 12 Dec 2026 13:45:07 GMT"
+ },
+ "https://www.real.gr/feed/": {
+  "etag": "W/\"1fbe28777d17f75462cc913f91b90b57\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:59 GMT"
+ },
+ "https://www.reforma.com/rss/portada.xml": {
+  "etag": "W/\"967cfb143e8add1:0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:38:33 GMT"
+ },
+ "https://www.reporter.al/feed/": {
+  "etag": "\"47e1386b0ccbb5bae971b1795368d50d-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 07:32:39 GMT"
+ },
+ "https://www.reviewjournal.com/feed/": {
+  "etag": "W/\"a86497601b98669d81c2cdb88d4b0d56\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:51 GMT"
+ },
+ "https://www.richmond-news.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:12 GMT"
+ },
+ "https://www.rionegro.com.ar/feed/": {
+  "etag": "W/\"efad741e0faa2ac646ae14559e5ccb88\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:10 GMT"
+ },
+ "https://www.riotimesonline.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 12:36:48 GMT"
+ },
+ "https://www.rmoutlook.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:59 GMT"
+ },
+ "https://www.rp.pl/rss_main": {
+  "last_modified": "Sat, 12 Dec 2026 13:48:00 GMT"
+ },
+ "https://www.ruhrnachrichten.de/region/dortmund/feed/": {
+  "etag": "\"41ef5ac83751933b236cfc4d29d9366c\"",
+  "last_modified": "Sat, 12 Dec 2026 14:00:00 GMT"
+ },
+ "https://www.ruskeslovo.com/feed/": {
+  "etag": "\"7739f3629f5750e348678b8832c26dcf\"",
+  "last_modified": "Sat, 12 Dec 2026 13:32:00 GMT"
+ },
+ "https://www.saarbruecker-zeitung.de/saarland/saarbruecken/feed.rss": {
+  "last_modified": "Sat, 12 Dec 2026 14:02:55 GMT"
+ },
+ "https://www.sabah.com.tr/rss/anasayfa.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:39:36 GMT"
+ },
+ "https://www.saechsische.de/arc/outboundfeeds/rss/category/lokales/dresden/?outputType=xml": {
+  "etag": "W/\"d403-ohdeI/aym2l3hxNihZqsv0zIwqU\"",
+  "last_modified": "Sat, 12 Dec 2026 14:00:30 GMT"
+ },
+ "https://www.saipantribune.com/index.php/feed/": {
+  "etag": "\"a2da94e636e803693e9817309f2dc9d2\"",
+  "last_modified": "Fri, 30 May 2025 07:33:44 GMT"
+ },
+ "https://www.sakshi.com/rss.xml": {
+  "etag": "W/\"1797053205\"",
+  "last_modified": "Sat, 12 Dec 2026 05:26:45 GMT"
+ },
+ "https://www.saltwire.com/feed/atom": {
+  "etag": "\"33eaa1cd46f8933cd2e02261c8835dea\"",
+  "last_modified": "Fri, 20 Nov 2026 22:53:31 GMT"
+ },
+ "https://www.samacharjagat.com/rss/top-news": {
+  "etag": "\"vzon9kmgg61hmku\""
+ },
+ "https://www.sangbadpratidin.in/feed/": {
+  "etag": "\"2bab9dc4e1eb2bde05ac341c4fd0103c\"",
+  "last_modified": "Sat, 12 Dec 2026 13:12:51 GMT"
+ },
+ "https://www.sankei.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"5f671-a1vbLbG58f99KPifaQzCNkgpupY\"",
+  "last_modified": "Wed, 25 Nov 2026 22:48:50 GMT"
+ },
+ "https://www.savonsanomat.fi/feed/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:59:07 GMT"
+ },
+ "https://www.schwaebische.de/sitemaps/sch/google-news-sitemap-index.xml": {
+  "last_modified": "Sat, 12 Dec 2026 14:02:55 GMT"
+ },
+ "https://www.schwarzwaelder-bote.de/sitemap-news.xml": {
+  "etag": "W/\"3e22217d5090a294c1d43d144e70a33a\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:18 GMT"
+ },
+ "https://www.scmp.com/rss/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:45:28 GMT"
+ },
+ "https://www.scotsman.com/news/rss": {
+  "etag": "W/\"7c59-50goIJqFnRD7RzA6qiB5p3EsKDo-gzip\""
+ },
+ "https://www.sdpnoticias.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"7543f-wq6XEcTayzp7QQg51g26eFQp+XY\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:05 GMT"
+ },
+ "https://www.searchlight.vc/rss": {
+  "etag": "W/\"8c9fac81723df9ba72a9b8a0964bca81-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:09 GMT"
+ },
+ "https://www.seattletimes.com/feed/": {
+  "etag": "W/\"2f76e83be7bc4e7096372f7826438b09-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 11:24:32 GMT"
+ },
+ "https://www.segabg.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:58 GMT"
+ },
+ "https://www.segye.com/Articles/RSSList/segye_recent.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:03:58 GMT"
+ },
+ "https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"b2dcf-D+c73sUEwh/BGJJDXeuxzDQnRuk\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:33 GMT"
+ },
+ "https://www.seoul.co.kr/xml/rss/google_flash_seoul.xml": {
+  "etag": "\"6b1d4609-1f8b\"",
+  "last_modified": "Sat, 12 Dec 2026 13:03:05 GMT"
+ },
+ "https://www.sfchronicle.com/sitemap_news.xml": {
+  "etag": "\"171-66263a75927b3-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 23:00:09 GMT"
+ },
+ "https://www.shafaq.com/ar?rss=1": {
+  "etag": "W/\"ce438d0ba58e21530dc7101ecb2203c3\""
+ },
+ "https://www.shawlocal.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"48f79-SfbK1dGOPZ0LqKqzrK2gkHbodQ0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:48 GMT"
+ },
+ "https://www.shropshirestar.com/rss": {
+  "etag": "W/\"1b01f-2gxLHaHCei6bLVEfX8xDM0/zYmE-gzip\""
+ },
+ "https://www.siasat.com/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:10:35 GMT"
+ },
+ "https://www.silive.com/arc/outboundfeeds/google-news-feed/": {
+  "etag": "W/\"e8332-wVaYftZrRyy6Qhsd7wcs4vjvNsM\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:45 GMT"
+ },
+ "https://www.sirajlive.com/rss": {
+  "etag": "\"e69c8dc5c73033ec05da796318cdcff1\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:35 GMT"
+ },
+ "https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"ef5f-iuCWYM2ey59Bg5OIx7wzA2k5y5E\"",
+  "last_modified": "Sat, 12 Dec 2026 13:13:25 GMT"
+ },
+ "https://www.smp.se/feeds/feed.xml": {
+  "etag": "W/\"117cb-peGbaTbqn4pBC/CIHPbHuxHzSLU\""
+ },
+ "https://www.snl24.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"2c1c7-xbVj+2407UpCdp30sxerey2atYM\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:38 GMT"
+ },
+ "https://www.sobujsylhet.com/feed": {
+  "last_modified": "Sat, 12 Dec 2026 13:13:00 GMT"
+ },
+ "https://www.somaliguardian.com/feed/": {
+  "etag": "\"6a5f21ad12f33aac64a58426551115cc\"",
+  "last_modified": "Sat, 12 Dec 2026 09:07:43 GMT"
+ },
+ "https://www.southwalesargus.co.uk/news/rss/": {
+  "etag": "\"a49a52de7bd591cf0961733becaa419d\"",
+  "last_modified": "Sat, 12 Dec 2026 13:53:22 GMT"
+ },
+ "https://www.st.nu/feeds/feed.xml": {
+  "etag": "W/\"e4e0-hxdTlFQ/yYzw8MXRmXmAOosbSZI\""
+ },
+ "https://www.standard.co.uk/rss": {
+  "etag": "W/\"1bafc-E5usVk5OvazHjVSmeiqnayavRXs-gzip\""
+ },
+ "https://www.standard.net.au/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 08:00:00 GMT"
+ },
+ "https://www.standardmedia.co.ke/rss/headlines.php": {
+  "last_modified": "Sat, 12 Dec 2026 13:15:16 GMT"
+ },
+ "https://www.staradvertiser.com/feed/": {
+  "etag": "W/\"f32c26c993736932947cab3048dac70e\"",
+  "last_modified": "Sat, 12 Dec 2026 10:16:43 GMT"
+ },
+ "https://www.startribune.com/rss": {
+  "etag": "W/\"20d9-OiTnxVqe6Mk9qkqJMjJS34HbIXg\""
+ },
+ "https://www.statesman.com/sitemap_news.xml": {
+  "etag": "\"58tf5ren3t7o-gzip\""
+ },
+ "https://www.stheadline.com/rss": {
+  "etag": "W/\"f3bfa3bfac6b77da10d9c92126e3d021\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:02 GMT"
+ },
+ "https://www.stol.it/rss": {
+  "etag": "W/\"6b1d490e-1ebc3\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:58 GMT"
+ },
+ "https://www.stomp.sg/rss": {
+  "etag": "W/\"16486-tQUr7RpgKv2SbN9QB1fhfJ9F8no\""
+ },
+ "https://www.straitstimes.com/news/singapore/rss.xml": {
+  "etag": "W/\"5941-MpshZT7O9MwXH01GrpkR97hInHs\""
+ },
+ "https://www.stuttgarter-zeitung.de/sitemap-news.xml": {
+  "etag": "W/\"9656083c99559f9712112415b0af81e8\"",
+  "last_modified": "Sat, 12 Dec 2026 13:14:50 GMT"
+ },
+ "https://www.sudanspost.com/feed/": {
+  "etag": "\"13a937248f8aeeafed3cc5ed09435031\"",
+  "last_modified": "Sat, 12 Dec 2026 07:38:30 GMT"
+ },
+ "https://www.sulinformacao.pt/feed/": {
+  "etag": "W/\"e53e9ea27a5f5e29e73576849ed540c3\"",
+  "last_modified": "Sat, 12 Dec 2026 12:00:00 GMT"
+ },
+ "https://www.sundaystandard.info/feed/": {
+  "etag": "\"cacb2ce5fd0f63a5bd77c7d3c874c325\""
+ },
+ "https://www.sunderlandecho.com/news/rss": {
+  "etag": "W/\"33d6-Uy1HmYLoAjsms4WDUYvu2NZhNIs-gzip\""
+ },
+ "https://www.sunstar.com.ph/api/v1/collections/home.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:14:57 GMT"
+ },
+ "https://www.surenio.com.ar/feed/": {
+  "etag": "\"65e2674f9d310ac6a41249ead509e349-gzip\"",
+  "last_modified": "Thu, 12 Nov 2026 03:43:30 GMT"
+ },
+ "https://www.swp.de/sitemap-news.xml": {
+  "etag": "W/\"d5f7e54160b7a2e93921c1eaf34505e9\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:19 GMT"
+ },
+ "https://www.sydsvenskan.se/feeds/feed.xml": {
+  "etag": "W/\"e1eb-FmUEkmbWM/4I0EC0Hz8NU4q30Es\""
+ },
+ "https://www.tagesspiegel.de/contentexport/feed/home": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:11 GMT"
+ },
+ "https://www.tamilmurasu.com.sg/rss.xml": {
+  "etag": "W/\"d115-1SpTRU9gAay43wGTx6W1x4YCMaU\""
+ },
+ "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"6037c-uYyS93XBUY62Z+eoBDsumHoITPU\"",
+  "last_modified": "Sat, 12 Dec 2026 13:46:34 GMT"
+ },
+ "https://www.tarunbharat.com/feed/": {
+  "etag": "W/\"88af32d7357f6267a9ce03b7a82beffe\"",
+  "last_modified": "Sat, 12 Dec 2026 12:36:18 GMT"
+ },
+ "https://www.telanon.info/feed/": {
+  "last_modified": "Fri, 11 Dec 2026 11:24:24 GMT"
+ },
+ "https://www.telegram.hr/feed/": {
+  "etag": "W/\"f9a734e7f3a3de1ec7b952efbb9e91f1\"",
+  "last_modified": "Sat, 12 Dec 2026 14:02:45 GMT"
+ },
+ "https://www.telegraph.co.uk/rss": {
+  "etag": "\"15bc84ec87ccb4c809ebf2553529f360\"",
+  "last_modified": "Sat, 12 Dec 2026 07:18:11 GMT"
+ },
+ "https://www.thaipost.net/feed/": {
+  "etag": "W/\"308a93dd1c573f43f88c50c1e7d550cf\"",
+  "last_modified": "Saturday, 12-Dec-2026 13:13:52 GMT"
+ },
+ "https://www.thairath.co.th/rss/news": {
+  "etag": "W/\"572a-N7MEdXvbnin1PrqiIQPjDJy4NM0\""
+ },
+ "https://www.tharrosnews.gr/feed/": {
+  "etag": "W/\"41ef5ac83751933b236cfc4d29d9366c\"",
+  "last_modified": "Sat, 12 Dec 2026 14:00:00 GMT"
+ },
+ "https://www.theargus.co.uk/news/rss/": {
+  "etag": "\"8b4e83bdc33d82e5d0886307b91a6377\"",
+  "last_modified": "Sat, 12 Dec 2026 13:58:08 GMT"
+ },
+ "https://www.theatlantic.com/feed/all/": {
+  "last_modified": "Sat, 12 Dec 2026 13:37:44 GMT"
+ },
+ "https://www.thecourier.com.au/rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 01:09:47 GMT"
+ },
+ "https://www.thegardenisland.com/rss": {
+  "etag": "W/\"64b98af293dd98f012d1fab9edf0b54a\"",
+  "last_modified": "Sat, 12 Dec 2026 10:05:21 GMT"
+ },
+ "https://www.theglobeandmail.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"27c26-78GjV2QUkaaXnGpW4ieOKD6v0yU\"",
+  "last_modified": "Sat, 12 Dec 2026 13:44:14 GMT"
+ },
+ "https://www.theguardian.com/europe/rss": {
+  "etag": "W/\"hash-8697225558507853118\""
+ },
+ "https://www.thehansindia.com/google_feeds.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:59 GMT"
+ },
+ "https://www.thehindu.com/feeder/default.rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:40:58 GMT"
+ },
+ "https://www.thehindubusinessline.com/feeder/default.rss": {
+  "last_modified": "Sat, 12 Dec 2026 12:53:45 GMT"
+ },
+ "https://www.thekashmirmonitor.net/feed/": {
+  "etag": "W/\"3e9da1e2fc19b6f0f7b9dab31bd45f21\"",
+  "last_modified": "Sat, 12 Dec 2026 09:48:42 GMT"
+ },
+ "https://www.themoscowtimes.com/rss/news": {
+  "etag": "W/\"4fd11c80001bcd15\"",
+  "last_modified": "Sat, 12 Dec 2026 13:22:10 GMT"
+ },
+ "https://www.thenational.scot/news/rss/": {
+  "etag": "\"14a06c4223fadaa47a4bd9f353d622a8\"",
+  "last_modified": "Sat, 12 Dec 2026 13:12:12 GMT"
+ },
+ "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"aab65-Z4OqDQvEAnVp0Be4JJLf/pE7WS8\"",
+  "last_modified": "Sat, 12 Dec 2026 13:47:10 GMT"
+ },
+ "https://www.thenorthernecho.co.uk/news/rss/": {
+  "etag": "\"01c625693c15999b0872e167a8a3a638\"",
+  "last_modified": "Sat, 12 Dec 2026 13:57:10 GMT"
+ },
+ "https://www.thesaturdaypaper.com.au/feed.xml": {
+  "etag": "\"johok52ijxnes\""
+ },
+ "https://www.thestar.co.uk/news/rss": {
+  "etag": "W/\"77e7-OkDwIov3GGxDz/XJSmHPvaUirUc-gzip\""
+ },
+ "https://www.thesun.co.uk/feed/": {
+  "etag": "W/\"3e03a010ec4aad9bcb5c7083e16a3f82\"",
+  "last_modified": "Sat, 12 Dec 2026 13:47:37 GMT"
+ },
+ "https://www.thesun.ie/news/irish-news/feed/": {
+  "etag": "W/\"5c39bb203f4c97604e60e9777fec2017\"",
+  "last_modified": "Sat, 12 Dec 2026 14:01:51 GMT"
+ },
+ "https://www.thetelegraphandargus.co.uk/news/rss/": {
+  "etag": "\"f83bd4143ee9450e19ab0f65c58f0ed9\"",
+  "last_modified": "Sat, 12 Dec 2026 13:57:11 GMT"
+ },
+ "https://www.thetidenewsonline.com/feed/": {
+  "etag": "\"396bb9e5cfd6b339ef5e1f2af9d3d675-gzip\"",
+  "last_modified": "Fri, 11 Dec 2026 09:55:03 GMT"
+ },
+ "https://www.thetimes.com/sitemaps/news": {
+  "etag": "\"2837a-1uvNk264pwdyE4PTJzf7EGm6OqQ\""
+ },
+ "https://www.timescolonist.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:02 GMT"
+ },
+ "https://www.timesleader.com/feed": {
+  "etag": "W/\"a6a30a9f6310177ca0c4f03d23348c98\"",
+  "last_modified": "Sat, 12 Dec 2026 08:18:56 GMT"
+ },
+ "https://www.timeslive.co.za/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"1df0f-HX5hs3fGVqWNF+HBZM6TNWNYNr4\"",
+  "last_modified": "Sat, 12 Dec 2026 13:17:06 GMT"
+ },
+ "https://www.tion.ro/feed": {
+  "etag": "\"791688c706c97bfbaf705c84d736df2c\"",
+  "last_modified": "Sat, 12 Dec 2026 13:51:02 GMT"
+ },
+ "https://www.tipperarylive.ie/rss": {
+  "etag": "W/\"4eff-nskqQBBQfme3XDsXWpQNdBRHh9k-gzip\""
+ },
+ "https://www.toledoblade.com/rss/": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:52 GMT"
+ },
+ "https://www.tooeleonline.com/rss": {
+  "etag": "\"c82ce9f3837c30a5c559f126f7b92f8b\"",
+  "last_modified": "Thu, 10 Dec 2026 00:37:04 GMT"
+ },
+ "https://www.tovima.gr/rss": {
+  "etag": "W/\"d06bc82f2a8c75fd6bf58c109a73fa02\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:50 GMT"
+ },
+ "https://www.tribuna.ro/rss": {
+  "etag": "\"13fc6214f4be70d165857b9eec0f2a13-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:18:52 GMT"
+ },
+ "https://www.tricityrecordnm.com/rss": {
+  "etag": "\"aa4b5245053492a8891fc5b9d7eded65\"",
+  "last_modified": "Sat, 12 Dec 2026 13:10:27 GMT"
+ },
+ "https://www.tt.com/rss/news.xml": {
+  "etag": "W/\"157d2-qm3aR42AYKqNcjkxfzJHMQ5xX+A\""
+ },
+ "https://www.tubantia.nl/enschede/rss.xml": {
+  "etag": "W/\"09b4e9a940dfcebe569424a5d85c4b919\""
+ },
+ "https://www.tunisienumerique.com/news-sitemap.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:04 GMT"
+ },
+ "https://www.unt.se/rss": {
+  "etag": "W/\"3df3-aoRJ6VILfeSs+siQPDtX7PJxV8U\""
+ },
+ "https://www.ururau.com.br/rss/geral/": {
+  "last_modified": "Sat, 12 Dec 2026 13:12:56 GMT"
+ },
+ "https://www.utusan.com.my/feed/": {
+  "last_modified": "Sat, 12 Dec 2026 13:15:42 GMT"
+ },
+ "https://www.vancouverisawesome.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:21 GMT"
+ },
+ "https://www.vanguardia.com/arc/outboundfeeds/rss/?outputType=xml": {
+  "etag": "W/\"98f9d-ckghvbb5H5EuZ7UOI9SHyCoihx0\"",
+  "last_modified": "Sat, 12 Dec 2026 13:16:50 GMT"
+ },
+ "https://www.vaol.hu/publicapi/hu/rss/vaol/articles": {
+  "last_modified": "Sat, 12 Dec 2026 14:01:14 GMT"
+ },
+ "https://www.vasabladet.fi/feeds/feed.xml": {
+  "etag": "W/\"1028b-Nno/h8srGi0RPYZW95ppMHDeh1Y\""
+ },
+ "https://www.vaticannews.va/en.rss.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:00:46 GMT"
+ },
+ "https://www.vb.kg/?rss": {
+  "last_modified": "Sat, 12 Dec 2026 06:30:15 GMT"
+ },
+ "https://www.vecernji.hr/feeds/latest": {
+  "last_modified": "Sat, 12 Dec 2026 13:11:00 GMT"
+ },
+ "https://www.vetogate.com/rss.aspx": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:14 GMT"
+ },
+ "https://www.vilaweb.cat/rss": {
+  "etag": "W/\"0c942868aeaaf341678be32304067159-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 13:15:56 GMT"
+ },
+ "https://www.vlt.se/feeds/feed.xml": {
+  "etag": "W/\"aea7-HdIJ8PoKABdXmETyqJ9zRX7PzD4\""
+ },
+ "https://www.volksfreund.de/region/trier-trierer-land/feed.rss": {
+  "last_modified": "Sat, 12 Dec 2026 14:02:56 GMT"
+ },
+ "https://www.voria.gr/rss-feed": {
+  "etag": "W/\"1797083874\"",
+  "last_modified": "Sat, 12 Dec 2026 13:57:54 GMT"
+ },
+ "https://www.wakatsera.com/feed/": {
+  "etag": "\"282d9debfc1a2976dd467974dbc3b0cb-gzip\"",
+  "last_modified": "Sat, 12 Dec 2026 12:57:04 GMT"
+ },
+ "https://www.washingtontimes.com/rss/headlines/culture/": {
+  "etag": "\"94089f7808ed19900a865d6ba1b7b028\"",
+  "last_modified": "Fri, 11 Dec 2026 22:14:34 GMT"
+ },
+ "https://www.westernadvocate.com.au/rss.xml": {
+  "last_modified": "Fri, 11 Dec 2026 18:45:00 GMT"
+ },
+ "https://www.westhawaiitoday.com/rss": {
+  "etag": "W/\"22478b7ae38bc0d1115350d9585fab3e\"",
+  "last_modified": "Sat, 12 Dec 2026 10:09:10 GMT"
+ },
+ "https://www.wienerzeitung.at/rss.xml": {
+  "etag": "\"6b1cd54c-495b\"",
+  "last_modified": "Sat, 12 Dec 2026 05:02:04 GMT"
+ },
+ "https://www.worcesternews.co.uk/news/rss/": {
+  "etag": "\"96fee70aee725215d983b5cb72901857\"",
+  "last_modified": "Sat, 12 Dec 2026 13:43:09 GMT"
+ },
+ "https://www.wz.de/nrw/wuppertal/feed.rss": {
+  "last_modified": "Sat, 12 Dec 2026 14:02:55 GMT"
+ },
+ "https://www.yaeyama-nippo.co.jp/rss": {
+  "etag": "W/\"d476996da887ee0885f58084eb4b114a\"",
+  "last_modified": "Fri, 11 Dec 2026 14:07:34 GMT"
+ },
+ "https://www.yamagata-np.jp/news/rss/index.xml": {
+  "etag": "\"185e-6626e1686b05e\"",
+  "last_modified": "Sat, 12 Dec 2026 11:27:04 GMT"
+ },
+ "https://www.yasstribune.com.au/rss.xml": {
+  "last_modified": "Thu, 03 Dec 2026 00:00:00 GMT"
+ },
+ "https://www.yeniasir.com.tr/rss/anasayfa.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:16:15 GMT"
+ },
+ "https://www.yenicaggazetesi.com/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:47 GMT"
+ },
+ "https://www.yenisafak.com/rss?take=60": {
+  "last_modified": "Sat, 12 Dec 2026 13:48:05 GMT"
+ },
+ "https://www.ynet.co.il/Integration/StoryRss2.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:39:34 GMT"
+ },
+ "https://www.yorkpress.co.uk/news/rss/": {
+  "etag": "\"f6fd9c2352c6ff9f7d5fd42cddaf4cec\"",
+  "last_modified": "Sat, 12 Dec 2026 13:57:02 GMT"
+ },
+ "https://www.yorkshirepost.co.uk/news/rss": {
+  "etag": "W/\"8b50-U3ww4A2Oi+t90gi+Eq8+6mEvuEU-gzip\""
+ },
+ "https://www.youm7.com/rss/SectionRss?SectionID=97": {
+  "last_modified": "Sat, 12 Dec 2026 13:17:45 GMT"
+ },
+ "https://www.yucatan.com.mx/feed": {
+  "etag": "W/\"9b59117069ada2c5477561b6fa7b45b0\"",
+  "last_modified": "Sat, 12 Dec 2026 11:30:00 GMT"
+ },
+ "https://www.zdg.md/rss": {
+  "etag": "W/\"f62021d04e288952a45b71cd4e4e1e48\""
+ },
+ "https://www.zeri.info/rss": {
+  "last_modified": "Sat, 12 Dec 2026 13:59:19 GMT"
+ },
+ "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:26:53 GMT"
+ },
+ "https://xml2.corriereobjects.it/feed-hp/homepage-restyle-2025.xml": {
+  "last_modified": "Sat, 12 Dec 2026 13:30:08 GMT"
+ },
+ "https://xperttimes.com/feed/": {
+  "last_modified": "Fri, 11 Dec 2026 16:23:31 GMT"
+ },
+ "https://yellowknifer.com/rss": {
+  "etag": "W/\"6929d5afda05c5989d2c03870d8a3505\"",
+  "last_modified": "Fri, 11 Dec 2026 22:42:29 GMT"
+ },
+ "https://yukon-news.com/rss": {
+  "etag": "W/\"00cd80bd71eda2934da788a7a1db9028\"",
+  "last_modified": "Sat, 12 Dec 2026 12:30:10 GMT"
+ },
+ "https://zarata.info/feed/": {
+  "etag": "W/\"06375cb72167de826313858a47e98690\"",
+  "last_modified": "Sat, 12 Dec 2026 13:36:48 GMT"
+ },
+ "https://ziare.com/rss/breaking_news.xml": {
+  "etag": "W/\"6b1d5236-c43f\"",
+  "last_modified": "Sat, 12 Dec 2026 13:55:02 GMT"
+ },
+ "https://ziarulunirea.ro/rss": {
+  "etag": "W/\"d4debd997088e3dfc18a1c59c98564d3\"",
+  "last_modified": "Sat, 12 Dec 2026 13:55:01 GMT"
+ },
+ "https://zlinsky.denik.cz/rss/vse.xml": {
+  "etag": "W/\"d35dcbfff4f22c8ffdb1d06ba4c1530f\""
+ },
+ "https://zn.ua/ukr/rss/full/": {
+  "last_modified": "Sat, 12 Dec 2026 13:18:15 GMT"
+ },
+ "https://zpravy.aktualne.cz/rss": {
+  "etag": "W/\"926cb21651307bb27f7fc979c8278e7e3078a150\"",
+  "last_modified": "Sat, 12 Dec 2026 12:59:00 GMT"
+ }
+}
